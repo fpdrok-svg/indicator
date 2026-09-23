@@ -103,23 +103,23 @@ Button: `Back`
 
 ### 5.1 Layout rules (App Store Guideline 3.1.2, ROSCA and state automatic-renewal laws)
 
-1. **The billed amount is the most prominent price.** "$49.99/year" is the largest price text. "$0.96/week", savings badges and "7-day free trial" must be smaller and placed below it. Apple rejects paywalls where the trial or a per-week price stands out more than the amount billed.
+1. **The billed amount is the most prominent price.** "$49.99/year" is the largest price text. The per-period equivalent ("$4.17/month" by default, or "$0.96/week" in the experiment, 16 §6), savings badges and "7-day free trial" must be smaller and placed below it. Apple rejects paywalls where the trial or a per-period price stands out more than the amount billed. Never use a free-trial toggle (rejected under 3.1.2 since January 2026).
 2. **Show trial wording only to eligible users.** Check introductory-offer eligibility (StoreKit or RevenueCat) before showing any trial text, and use the no-trial variant otherwise.
 3. **Put the disclosure directly under the purchase button.** Use readable size and contrast, visible without scrolling or tapping. No light-grey fine print.
-4. **Always show** Restore Purchases, Terms of Use, Privacy Policy and "Have a code?", plus a visible way to close the paywall. [confirm: hard-paywall design, PLAN §2.3]
+4. **Always show** Restore Purchases, Terms of Use, Privacy Policy and "Have a code?". PillPath uses a hard paywall with no close button (decided: 01 §1), which App Review permits when the terms and restore are visible. [confirm: counsel is comfortable with the hard paywall under state automatic-renewal laws]
 5. **Match the button to the selected plan.** Pre-selecting annual is fine.
 
 ### 5.2 Plan tiles (US examples)
 
 | Plan | Main price (largest) | Secondary line (smaller) |
 |---|---|---|
-| Annual, trial-eligible | $49.99/year | 7-day free trial · $0.96/week |
-| Annual, not trial-eligible | $49.99/year | $0.96/week |
+| Annual, trial-eligible | $49.99/year | 7-day free trial · $4.17/month (experiment: $0.96/week) |
+| Annual, not trial-eligible | $49.99/year | $4.17/month (experiment: $0.96/week) |
 | Monthly | $12.99/month | — |
 | Weekly | $5.99/week | — |
-| Promotional annual (e.g. Black Friday) | $29.99/year | 7-day free trial · renews at $29.99/year [confirm renewal price] |
+| Promotional annual (e.g. Black Friday) | $29.99/year | 7-day free trial · renews at $29.99/year (price lock, decided in 00-decisions §5) |
 
-> **Drafting note.** As configured in `00-decisions.md` §5, the promotional products `pillpath.premium.annual.p29` and `.p39` are separate annual products. They renew at $29.99 and $39.99, not $49.99. If the intent is a first-year-only discount, the products must be set up differently and the tile must show the renewal price.
+> **Decided.** The promotional products `pillpath.premium.annual.p29` and `.p39` are separate annual products that renew at $29.99 and $39.99. That price lock is intentional (00-decisions §5; 05 §3), and the tile and disclosure state the renewal price.
 
 ### 5.3 Purchase button
 

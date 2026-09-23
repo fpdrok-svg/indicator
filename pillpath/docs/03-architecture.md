@@ -263,6 +263,10 @@ Pure: from profile + medication + today's logs + settings + now → list of `Pla
 - Triggers: `UNCalendarNotificationTrigger` with local `DateComponents` for scheduled reminders (DST-correct); `UNTimeIntervalNotificationTrigger` for `dose.eatnow`.
 - Re-plan on: app active, any DoseLog/MealLog/WaterLog change, settings change, medication change, time-zone change (`NSSystemTimeZoneDidChange`).
 - Handling "I took it" from a notification: the app opens (foreground), `DeepLinkRouter` logs the dose with `takenAt = notification delivery time` if the user tapped within 10 minutes, else asks "When did you take it?".
+- **v1.1, iOS 26+ only: AlarmKit** (17 §3.3).
+  - An `AlarmService` schedules the daily pill alarm and the "You can eat now" alarm as true alarms, which sound even in Silent mode or a Focus. It asks for alarm permission the first time the user turns on "Use a real alarm" in Settings → Reminders.
+  - AlarmKit's countdown uses a Live Activity with `AlarmAttributes`; reuse the pill-timer design (02 §5).
+  - On iOS 17–25, keep the local notifications above. Never schedule both for the same event.
 
 ### 8.2 HealthKit — `HealthKitService`
 - Read: `bodyMass`, `stepCount`. Write: `dietaryProtein`, `dietaryFiber`, `dietaryWater`, `dietaryEnergyConsumed`, `bodyMass` (only weights the user enters in PillPath).

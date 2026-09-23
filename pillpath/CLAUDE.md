@@ -22,6 +22,7 @@ PillPath is a native iPhone app (Swift 6 / SwiftUI, iOS 17+) for people on GLP-1
 10. Photos never leave the device, except the single meal photo sent for analysis, which the Worker doesn't store.
 11. No PHI outside the Clinic Edition lane (00 §13).
 12. Marketing never sells weight loss (00 §12).
+13. No dark patterns in onboarding or the paywall: no free-trial toggles, no decline-time discounts, no fake loaders, countdowns or user counts, no weight predictions (16 §7). Every number shown to a user is real.
 
 ## Privacy and consent in code
 

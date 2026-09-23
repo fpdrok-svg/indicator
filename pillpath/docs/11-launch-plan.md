@@ -3,7 +3,7 @@
 How PillPath goes from Day 1 (Mon 28 Sep 2026) to $1M of revenue: what happens each day before launch, the launch-day run of show, the gates and their pre-decided responses, every channel, paid ads, the seasonal campaigns, and the month-by-month targets.
 
 - **Follows** [`00-decisions.md`](00-decisions.md) (wins on any conflict). The numbers are the Base scenario of [`15-financial-model.md`](15-financial-model.md).
-- **Channel manuals:** content [`12`](12-content-playbook.md), creators [`13`](13-creator-program.md), App Store [`10`](10-app-store-listing.md), clinics [`14`](14-clinic-edition.md). Build: [`08`](08-build-plan.md); release: [`09`](09-qa-release.md).
+- **Channel manuals:** content [`12`](12-content-playbook.md), creators [`13`](13-creator-program.md), App Store [`10`](10-app-store-listing.md), clinics [`14`](14-clinic-edition.md). Conversion: [`16`](16-conversion-playbook.md). Competition: [`17`](17-competitive-strategy.md). Build: [`08`](08-build-plan.md); release: [`09`](09-qa-release.md).
 - **Owner:** the founder. Everything here is operational; none of it needs code except where a ticket is named.
 
 ---
@@ -19,6 +19,7 @@ How PillPath goes from Day 1 (Mon 28 Sep 2026) to $1M of revenue: what happens e
 | **The target** | $1,532,281 of revenue in 12 months (Base); cumulative revenue passes **$1M in July 2027**. |
 | **Cash** | Starts at $200. The lowest point is $291 at the end of October. Apple's first payout lands **Thu 3 Dec**. |
 | **Biggest external risk** | Platform policy on GLP-1 content (TikTok especially). The response is in §7. |
+| **Biggest market risk** | A crowded category. MeAgain (a reported $400K month, $99.99/yr) and Shotsy (free core) lead. The wedge and responses are in 17. |
 
 ---
 
@@ -410,6 +411,7 @@ The team grows only as revenue allows (15 §8):
 | **Wednesday** | Release day. TestFlight first, then App Store; phased release on (09 §10). |
 | **Friday** | Creator payouts on payout weeks, weekly web commission, new agreements (13 §6). |
 | **Sunday** | Plan next week's content, check the calendar and render the batch. |
+| **First Monday of each month** | Competitor review, about 45 minutes (17 §9): prices, ratings, features, keywords, creator programs. Log it in `docs/competitors-log.md`. |
 
 ### 10.3 The metrics that decide everything (07)
 

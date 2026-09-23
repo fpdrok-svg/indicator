@@ -136,6 +136,7 @@ Every account can express every angle through its own topic. Example: the protei
 - Before/after images, body close-ups, scales showing numbers, measuring tapes around waists, "what I eat in a day" at low calories.
 - "Ozempic face" and other appearance-shaming trends.
 - Anything aimed at people under 18.
+- Posts that name, compare or mock competitor apps. Comparisons live only on the website's dated, sourced comparison pages (17 §5.3).
 
 ---
 

@@ -76,7 +76,7 @@ Strategy background: [`research/1m-plan/PLAN.md`](../../research/1m-plan/PLAN.md
 | `pillpath.premium.annual.p39` | 1 year | $39.99 | 7-day free trial | `promo_ny`, `winback` |
 | `pillpath.premium.annual.p29` | 1 year | $29.99 | 7-day free trial | `promo_bf` |
 
-**RevenueCat offerings:** `default` (current), `promo_bf`, `promo_ny`, `winback`, and `web_default` (Web Billing: annual $49.99 with 7-day trial and monthly $12.99; no weekly on web because Stripe's fixed 30¢ fee is 5% of $5.99).
+**RevenueCat offerings:** `default` (current), `promo_bf`, `promo_ny`, `winback`, `welcome` (v1.1 experiment only: `annual.p39`, shown once per install and never at the moment of decline; 16 §4.3), and `web_default` (Web Billing: annual $49.99 with 7-day trial and monthly $12.99; no weekly on web because Stripe's fixed 30¢ fee is 5% of $5.99).
 
 **Promo calendar (the app switches offering via remote config, 03-architecture.md §6):**
 
@@ -179,7 +179,7 @@ Every target is editable in Settings and shows "Your clinician or dietitian may 
 pillpath/
   HANDOFF.md            start here
   CLAUDE.md             rules every Claude Code session must follow
-  docs/                 00–15 specifications
+  docs/                 00–17 specifications
   prompts/              AI system prompts, JSON schema, red-flag rules, eval set spec
   content/              hooks, slideshow outlines, 30-day calendar, in-app tips, creator templates
   legal/                policy and agreement drafts (lawyer review required)
@@ -205,6 +205,7 @@ pillpath/
 10. Photos never leave the device except the single meal photo sent for analysis, which the Worker does not store.
 11. **No PHI outside the clinic lane.** Health data is stored server-side only for patients linked to a clinic, only in the Clinic Edition lane on Google Cloud under a BAA (§13), and never reaches the Worker, RevenueCat, PostHog or Anthropic from that lane.
 12. **Marketing never sells weight loss.** No weight-loss claims, scale numbers, before/after or body-check content, drug packaging, pens, pills or syringe emoji in brand or paid content; paid creator posts only on platforms whose branded-content policy allows PillPath (§12).
+13. **No dark patterns in onboarding or the paywall.** No free-trial toggles, no discount at the moment of decline, no fake loaders, countdowns or user counts, no weight-loss predictions, no confirmshaming (16 §7).
 
 ## 12. Marketing and platform policy
 

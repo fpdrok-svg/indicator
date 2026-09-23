@@ -26,7 +26,7 @@ Naming: `object_action`, snake_case. Properties: snake_case, only the listed key
 | Event | Properties (allowed values) | Fired when |
 |---|---|---|
 | `app_opened` | `source`: `cold`/`warm`/`notification`/`widget`/`deeplink` | Scene becomes active |
-| `onboarding_step_viewed` | `step`: `welcome`,`medication`,`dose`,`timing`,`weight`,`about`,`concerns`,`side_effects`,`eating`,`activity`,`attribution`,`notifications`,`health`,`consent`,`building`,`plan` | Screen appears (queued until consent) |
+| `onboarding_step_viewed` | `step`: `medication`,`dose`,`timing`,`weight`,`about`,`concerns`,`side_effects`,`eating`,`activity`,`attribution`,`notifications`,`health`,`building`,`plan` | Screen appears. Sent from screen 3 on, and only after the user chose "Share analytics" on screen 2. Welcome and consent views are never sent. |
 | `onboarding_answer` | `step`; `value`: for medication → `pill`/`shot`/`other`; for attribution → the source key; for others → `answered`/`skipped` | Continue tapped |
 | `onboarding_completed` | `duration_s` (int, bucketed to 10 s) | Screen 16 CTA |
 | `permission_prompted` | `type`: `notifications`/`healthkit`/`camera`/`photos_add` | Before system prompt |
@@ -38,6 +38,10 @@ Naming: `object_action`, snake_case. Properties: snake_case, only the listed key
 | `purchase_completed` | `plan`; `channel`; `trial`: bool | Entitlement active after purchase |
 | `purchase_failed` | `plan`; `reason`: `cancelled`/`error`/`pending` | StoreKit result |
 | `restore_tapped` / `restore_result` | `found`: bool | |
+| `activation_step_completed` | `step`: `reminder_set`/`first_dose_logged`/`first_meal_snapped` | A "Getting started" item ticks (01 §4.11) |
+| `trial_recap_viewed` | — | The day 5–6 recap card appears (01 §4.12) |
+| `upgrade_prompt_viewed` / `upgrade_prompt_result` | `accepted`: bool | v1.1 monthly → annual prompt (16 §4.4) |
+| `welcome_offer_viewed` | — | v1.1 experiment only (16 §4.3) |
 | `offer_code_opened` | — | |
 | `dose_logged` | `route`: `oral`/`injection`; `timer`: bool; `late`: bool | DoseLog saved |
 | `dose_undone` | — | |

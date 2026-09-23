@@ -80,7 +80,7 @@ Judge a creator only after at least **4 videos and 20,000 total views**. Before 
 A **US adult who is really taking a GLP-1 medication** and films their real routine: mornings, meals, side effects and check-ins. They talk to camera or voice over, post at least twice a week, reply to comments, and are liked because they're honest.
 
 Priority segments, in order:
-1. **Daily-pill users:** the Wegovy® pill and Foundayo™. This is the least-contested position (PLAN §1.4), so aim for at least 40% of active creators here.
+1. **Daily-pill users:** the Wegovy® pill and Foundayo™. It has no dominant brand yet, although MeAgain and Shotsy now market pill features (17 §1), so aim for at least 40% of active creators here.
 2. **Switchers** moving from a weekly shot to a pill, or the other way round.
 3. **50+ and Medicare starters.** The Medicare GLP-1 Bridge ($50 copay) brought in a large group of older adults, and this audience trusts peers. Hashtag #glp1over50.
 4. **Weekly-shot users** (Zepbound®, Mounjaro®, Wegovy®, Ozempic®, compounded) whose content is about food, protein and routine.

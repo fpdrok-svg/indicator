@@ -19,12 +19,13 @@ Canonical products/prices/offerings: [00-decisions.md §5](00-decisions.md). Pro
 7. **App Store Server Notifications V2:** set the production and sandbox URLs to RevenueCat's (from the RevenueCat dashboard).
 8. **In-App Purchase key (.p8):** create in Users and Access → Integrations → In-App Purchase; upload to RevenueCat.
 9. **Sandbox testers:** create 3 (for trial, monthly, lapsed tests).
+10. **Billing Grace Period:** turn it on for the subscription group (App Store Connect → Subscriptions → Billing Grace Period) at the longest duration offered. Subscribers keep access while Apple retries a failed payment, which recovers involuntary churn (16 §4.4).
 
 ## 2. RevenueCat setup
 
 - Project "PillPath"; iOS app with the bundle ID; upload the IAP key; App Store Connect API key for price import (optional).
 - Entitlement `premium` attached to all five products (and the web products).
-- Offerings: `default`, `promo_bf`, `promo_ny`, `winback`, `web_default` exactly as in 00 §5. Package identifiers: `$rc_annual`, `$rc_monthly`, `$rc_weekly` (custom packages for promo annuals: `annual_p39`, `annual_p29`).
+- Offerings: `default`, `promo_bf`, `promo_ny`, `winback`, `web_default` exactly as in 00 §5, plus **`welcome`** in v1.1 (the `annual.p39` package, used only by the welcome-offer experiment, 16 §4.3). Package identifiers: `$rc_annual`, `$rc_monthly`, `$rc_weekly` (custom packages for promo annuals: `annual_p39`, `annual_p29`).
 - **Web Billing** (Stripe): connect Stripe, create web products (annual $49.99 with 7-day trial, monthly $12.99), create a **Web Purchase Link** for `web_default`; put its URL in remote config `paywall.web_purchase_url`. Enable the customer portal link.
 - Integrations: none that send data to ad platforms. (RevenueCat → PostHog integration **off**; the app sends its own purchase events to PostHog only for opted-in users.)
 - Webhooks: none needed at launch.
@@ -34,24 +35,29 @@ Canonical products/prices/offerings: [00-decisions.md §5](00-decisions.md). Pro
 Both variants render from the same `PaywallModel` (offering, packages, eligibility, variant, storefront). All strings are in the String Catalog.
 
 ### Variant A — multi-page (default)
-**Page 1 — "Your plan is ready"**
+**Page 1 — "Your plan is ready"** (personalized, 16 §3.1)
 - Header illustration (sunrise over a path).
-- `Copy [pw.a.p1.title]` **Your week-{n} plan is ready**
-- Benefit rows (02 §5.12): "Pill timer and 'you can eat now' alerts" · "Protein from a photo in seconds" · "Side-effect help, day or night" · "Progress reel and doctor-ready report"
+- `Copy [pw.a.p1.title]` **Your {Wegovy® pill} plan for week {n} is ready**. Use the chosen medication, with ® / ™ on first use; for "Other", say "GLP-1".
+- Chips from onboarding answers: the top concern · "{95–125} g protein" · "Pill {6:30} → eat {7:00}" (or "Shot day {Sunday}").
+- Benefit rows (02 §5.12), with the top concern's row first: "Pill timer and 'you can eat now' alerts" · "Protein from a photo in seconds" · "Side-effect help, day or night" · "Progress reel and doctor-ready report"
+- Creator line, only when `attr_creator` is set: `Copy [pw.creator]` "{Creator name} sent you: use code {CODE} for 14 days free →". It opens the offer-code sheet (§7).
 - Primary: **Continue**
 
 **Page 2 — "How your free week works"** (only if eligible for the intro offer; otherwise skip to page 3)
-- `TrialTimeline`: Today — "Full access to everything" · Day 5 — "We'll remind you before your trial ends" · Day 7 — "You're charged {$49.99}/year unless you cancel"
+- `TrialTimeline`: Today — "Full access to everything" · Day 5 — "We'll remind you that your trial ends in 2 days" · Day 7 — "{$49.99}/year starts on {date}. Cancel anytime before then."
+- `Copy [pw.due_today]` **Due today: $0.00** (trial-eligible only).
+- If notifications aren't authorized: a plain button `Copy [pw.reminder.enable]` "Turn on the trial reminder" that asks for notification permission. It must be a button, never a toggle (16 §7).
 - Caption: "Cancel anytime in Settings → [your name] → Subscriptions."
 - Primary: **Continue**
 
 **Page 3 — Plans**
 - `PlanOptionCard` × 3, annual preselected:
-  - Annual — "7 days free, then {$49.99}/year" · sub "{$0.96}/week, billed yearly" · badge "7 days free". **The billed amount ($49.99/year) is always the most prominent price**; the weekly equivalent is smaller and secondary (Guideline 3.1.2; legal/in-app-disclosures)
+  - Annual — **"{$49.99}/year"** · sub "7 days free · just {$4.17}/month" (experiment 3 tests "{$0.96}/week", 16 §6) · badge "Best value · Save {68}%". The savings figure is computed from the StoreKit prices (1 − annual ÷ (12 × monthly)) and must be exact. **The billed amount ($49.99/year) is always the most prominent price**; the per-period equivalent is smaller and secondary (Guideline 3.1.2; legal/in-app-disclosures)
   - Monthly — "{$12.99}/month"
   - Weekly — "{$5.99}/week"
 - Primary CTA text depends on selection: annual & eligible → **Start my free week**; otherwise **Subscribe**.
-- Under the CTA (caption): exact disclosure (§5).
+- Under the CTA (caption): "Due today: $0.00" when trial-eligible, then the exact disclosure (§5).
+- Social proof only as 16 §3.5 allows: the live App Store rating once it's ≥ 4.6 with ≥ 50 ratings, and the RD review line once true. Never a user count.
 - Link row: Restore · Terms · Privacy · Have a code?
 - US storefront only: text button **Subscribe on the web** (§6).
 
@@ -81,6 +87,7 @@ Always followed by links: Terms of Service · Privacy Policy. (Apple's standard 
 - Visible only when `Storefront.current?.countryCode == "USA"` **and** remote config `paywall.show_web_link == true`.
 - Label: `Copy [pw.web.link]` "Subscribe on the web" · sub-caption "Pay with card or Apple Pay in your browser."
 - Tap → build `web_purchase_url?app_user_id=<RevenueCat app user ID>` → open in the **system browser** (not an in-app web view; RevenueCat and Apple's guidelines require the purchase to finish in a browser).
+- **Apple Pay is the default payment method** on the web checkout page. It's the single biggest lever for web conversion (Adapty 2026; 16 §3.4). Keep in-app purchase as the primary button, because it converts about 45% better.
 - On return to the app: refresh customer info; if `premium` is active → success sheet.
 - Prices on web equal App Store prices (no discount claims about the web). Rationale for us: Apple currently takes 0% on US link-outs and Stripe pays out in days (cash flow, 15 §6.2). Treat the 0% as temporary.
 - Web subscribers manage/cancel via the RevenueCat customer portal link (Settings → Subscription → "Manage on the web").
@@ -100,15 +107,20 @@ Always followed by links: Terms of Service · Privacy Policy. (Apple's standard 
 - Numerator: trial starts and paid conversions per `pw_variant`, pulled from RevenueCat (customer lists export / API filtered by subscriber attribute).
 - Primary metric: **paid conversions per install at day 14** (trial converts on day 7). Guardrail: refund rate, day-30 retention.
 
-**Experiment queue (one at a time, ≥ 1,000 paywall views per arm or 14 days, whichever is later):**
-| # | Test | Arms | Start |
-|---|---|---|---|
-| 1 | Layout | A multi-page vs B single-page | Launch |
-| 2 | Trial length on annual | 7-day vs 3-day | After #1 |
-| 3 | Annual price | $49.99 vs $59.99 (new product IDs `annual.p59`) | M2 |
-| 4 | Plan set | annual+monthly+weekly vs annual+weekly | M3 |
-| 5 | Page-1 benefit order | pill-first vs protein-first | M3 |
-Decision rule: ship the winner if it improves the primary metric by ≥ 10% relative with the guardrails not worse by > 10%; otherwise keep control. Log every result in `docs/experiments-log.md` (create on first test).
+**Experiment queue:** the ordered roadmap, with arms, start dates and the sample each arm needs, is in **16 §6**. Summary:
+1. layout A vs B (launch);
+2. trial length 7 vs 3 days;
+3. per-period display, monthly vs weekly equivalent;
+4. annual price $49.99 vs $59.99 (`annual.p59`);
+5. plan set with a weekly plan that has a 3-day trial;
+6. a commitment step;
+7. the value demo (a sample plate);
+8. the welcome offer (v1.1, 50% holdout);
+9. onboarding length.
+
+**Sample size:** at a ~10% baseline, detecting a 20% relative lift needs about **3,800 paywall views per arm**; a 10% lift needs about **15,000 per arm**. Run big-swing tests first, while traffic is low.
+
+**Decision rule:** ship the winner only if it beats control on the primary metric by at least the effect size the test was designed for, with 95% confidence, and the guardrails are no worse by more than 10%. Otherwise keep control. Log every result in `docs/experiments-log.md` (create on first test).
 
 ## 9. RevenueCat subscriber attributes (no health data)
 
@@ -123,7 +135,9 @@ Never set medication, symptoms, weights or any health value as an attribute.
 
 ## 10. Lifecycle messaging tied to billing (all local notifications, 01 §7)
 
-- Trial ends tomorrow reminder (honest, with the price).
+- Trial reminder **48 hours before the trial ends** (day 5), with the date and price (01 §7). It matches the paywall timeline.
+- "Your first week" recap card on trial day 5–6, with real counts only (01 §4.12).
+- v1.1: a monthly → annual upgrade prompt, shown once after a monthly subscriber's 2nd renewal (16 §4.4). The welcome-offer experiment for non-converters is shown once per install, never at the moment of decline (16 §4.3).
 - Billing-issue banner on Today when RevenueCat reports a billing problem in grace period.
 - Lapsed ≥ 14 days: next launch shows the `winback` offering.
 - No manipulative patterns: no fake urgency, no pre-checked upsells, no hidden cancel paths (FTC and state auto-renewal laws; Apple Guideline 3.1.2).

@@ -9,6 +9,7 @@
 > - **Privacy:** consent comes before any health question, analytics are opt-in, and AI features have their own consent. The server stores no AI conversations except opt-in feedback transcripts (no ID, 90 days), which replaces §9's "log AI answers".
 > - **Clinic Edition:** build only after $50k of trailing-30-day revenue or 5 written pilot requests; pilots from Mon 4 Jan 2027, paid from February ([`pillpath/docs/14`](../../pillpath/docs/14-clinic-edition.md) §10).
 > - **Claude Code on a budget:** Claude Pro at launch; Max plans switch on only as revenue triggers them.
+> - **Competition:** the pill niche is no longer uncontested. MeAgain (a reported $400K month with a TikTok-creator playbook, $99.99/yr) and Shotsy (free core, pill countdown on iOS 26) both market pill features, and Noom and MyFitnessPal now give GLP-1 features away free. The wedge, positioning and responses are in [`pillpath/docs/17`](../../pillpath/docs/17-competitive-strategy.md); conversion tactics are in [`pillpath/docs/16`](../../pillpath/docs/16-conversion-playbook.md).
 
 This plan comes from ten parallel research passes plus targeted checks:
 - real cases that went from $0 to $1M with no audience;

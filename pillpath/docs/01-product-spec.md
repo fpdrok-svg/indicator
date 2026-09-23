@@ -188,9 +188,11 @@ Shown **before any health question**. Washington's My Health My Data Act require
 - Events: `permission_prompted {type: healthkit}`, `permission_result {type, granted}` (HealthKit doesn't reveal read-authorization status; send `granted: unknown` for read).
 
 ### Screen 15 — Building your plan (`step: building`)
-- Full-screen, no buttons, ~3.5 s total. Animated ring filling while three lines tick in sequence (0.9 s each):
-  `Copy` "Setting your protein range…" → "Timing your {pill routine|shot day}…" → "Picking tips for week {n}…"
-- Computes the plan (03 §5.3) during the animation.
+- Full-screen, no buttons, ~3.5–4 s total. An animated ring fills while three lines tick in sequence (about 1 s each). **Each line ends with the real value just computed** (16 §2.2):
+  - `Copy [onb.build.protein]` "Setting your protein range… **{95–125} g a day** ✓"
+  - `Copy [onb.build.routine]` "Timing your {pill routine|shot day}… **{pill 6:30 AM → eat from 7:00 AM | Sunday 9:00 AM}** ✓"
+  - `Copy [onb.build.tips]` "Picking tips for week {n}… **{3} tips for {nausea|your routine}** ✓"
+- Computes the plan (03 §5.3) before the animation starts, so every value shown is real. No fake percentages or invented "data points". With Reduce Motion, show the finished list at once.
 
 ### Screen 16 — Your plan (`step: plan`)
 - `Copy [onb.plan.title]` **Your plan for week {n}** (week 1 if starting soon or no date)
@@ -200,8 +202,10 @@ Shown **before any health question**. Washington's My Health My Data Act require
      - 30-min pill: "Take your pill at {6:30 AM} → eat from {7:00 AM}"
      - Foundayo: "Take your pill at {8:00 AM}, with or without food"
      - Shot: "Shot day: {Sunday} at {9:00 AM} · rotate sites"
-  3. **This week's focus** — the top chosen concern with a 3-item checklist from `content/tips.json` (tags match).
-  4. **Water** — "{64} oz a day"
+     - **Morning preview:** a short looping animation (under 4 s, no sound) of the Lock Screen: the pill reminder, the countdown and "You can eat now ✓" at {7:00 AM}. Foundayo shows the daily reminder, and shots show the shot-day reminder. It's a rendered mock of the real Live Activity (02 §5), marked `Copy [onb.plan.preview]` "Your mornings with PillPath". Reduce Motion shows a still.
+  3. **Your first 4 weeks** — `Copy [onb.plan.weeks]` four rows built from the top concern and medication (16 §2.3): "Week 1: Lock in your {pill|shot} routine" · "Week 2: Hit your protein range 4 days out of 7" · "Week 3: Spot your side-effect patterns" · "Week 4: Your first progress reel and doctor-ready report". **No weight predictions or goal dates.**
+  4. **This week's focus** — the top chosen concern with a 3-item checklist from `content/tips.json` (tags match).
+  5. **Water** — "{64} oz a day"
 - Source line (caption): `Copy [onb.plan.source]` Protein range based on the 2025 joint advisory from ACLM, ASN, OMA and TOS. Your clinician or dietitian may set a different target.
 - Primary `Copy [onb.plan.cta]` **Start my plan** → saves all records, schedules notifications (per permission), fires `onboarding_completed`, then presents the paywall.
 
@@ -212,7 +216,9 @@ Shown **before any health question**. Washington's My Health My Data Act require
 - Shown after screen 16, at every launch without entitlement, and from Settings → Subscription.
 - Two variants (A multi-page, B single-page) assigned by remote config; A is the default.
 - Always shows: plan picker (annual preselected), trial explainer (if eligible), exact subscription disclosure text, Restore, Terms, Privacy, "Have a code?", and on the US storefront "Subscribe on the web".
-- On purchase success: confetti-free, calm success sheet `Copy [pw.success.title]` "You're in. Let's do week {n}." → Today.
+- **Personalized** from onboarding answers (medication, top concern, protein range, pill or shot time) and, for creator-attributed users, a line with the creator's code (05 §3; 16 §3).
+- **Never:** a free-trial toggle, a discount at the moment of decline, a fake countdown or an invented user count (16 §7).
+- On purchase success: confetti-free, calm success sheet `Copy [pw.success.title]` "You're in. Let's do week {n}." → **one guided first action** (§4.11), then Today.
 - If the user leaves the app on the paywall without buying, schedule **one** local notification 24 h later (§7, "Plan ready").
 
 ---
@@ -298,6 +304,18 @@ Scrollable vertical stack, 16 pt side margins, 12 pt gaps between cards. Pull-to
 ### 4.10 Empty / first-day state
 - If no logs yet today and it's the first day: a dismissible card at the top `Copy [today.first.title]` "Start with one thing today" with three links: "Log your pill/shot", "Snap your next meal", "Tap +8 oz after a glass of water".
 
+### 4.11 First win and "Getting started" (Day 0)
+- Right after the purchase success sheet, one guided action by medication (16 §4.1):
+  - 30-minute pill: `Copy [first.pill]` "Set tomorrow's pill reminder: {6:30 AM}", with **Confirm** and **Change time**.
+  - Foundayo: "Pick your daily pill time".
+  - Weekly shot: "Log your last shot so we can track your site rotation".
+  - Starting soon: "Save your start date".
+- Then Today shows a **Getting started** card with 3 items: reminder set · first dose logged · first meal snapped. Each item ticks when done and fires `activation_step_completed {step}` (07). The card hides when all 3 are done or it's dismissed.
+
+### 4.12 "Your first week" recap (trial Days 5–6)
+- Shown once, on the first open on trial day 5 or 6, if the user is in a trial. It uses real counts only: `Copy [today.recap]` "Your first week: {6} doses logged on time · {4} days in your protein range · {Your first reel is ready}". It adds the renewal line: "Your plan renews on {Wed, Oct 28} for {$49.99}/year. Manage in Settings."
+- Hidden if there's nothing to show (no logs). Fires `trial_recap_viewed`.
+
 ---
 
 ## 5. Plate analysis (meal photo)
@@ -360,7 +378,7 @@ Scrollable vertical stack, 16 pt side margins, 12 pt gaps between cards. Pull-to
 | `water.nudge` | 11:00 and 16:00 | Off | "Water check" / "You're at {24} of {64} oz." | same generic | "+8 oz" (background intent) |
 | `weighin.weekly` | Weekly, default Monday 07:00 | On | "Weekly weigh-in" / "Same time, same scale, before breakfast." | generic | — |
 | `refill` | 3 days before `refillDate`, 09:00 | Off until a date is set | "Refill in 3 days" / "Your refill date is {Friday}." | generic | — |
-| `trial.ending` | 24 h before trial end (from RevenueCat expiration date while in trial) | On | "Your free week ends tomorrow" / "You'll be charged {$49.99} for a year unless you cancel in Settings today." | same | — |
+| `trial.ending` | **48 h before trial end** (day 5 of 7, matching the paywall timeline; from the RevenueCat expiration date while in trial) | On | "Your free week ends on {Wed, Oct 28}" / "You'll be charged {$49.99} for a year unless you cancel in Settings before then." | same | — |
 | `paywall.planready` | 24 h after onboarding finished without purchase, once | On | "Your plan is ready" / "Pick up where you left off — week {n} is set up." | generic | — |
 | `reengage.3d` | 3 days after last app open (rescheduled on every open) | On | "How's week {n} going?" / "A 20-second check-in keeps your streak alive." | generic | — |
 
@@ -504,8 +522,8 @@ Cards: dose adherence (% of scheduled doses logged in the last 30 days), protein
 
 | Version / month | Feature |
 |---|---|
-| v1.1 (M2) | Web checkout polish, recipes + "30-day protein reset" program, streak sharing cards, water widget intents, first paywall experiment winners |
-| v1.2 (M3) | "Keep it off" maintenance program; Senior mode (larger text, simplified Today, caregiver share link) |
+| v1.1 (M2) | **AlarmKit pill alarm and "You can eat now" alarm on iOS 26+** (17 §3.3); **Simple mode** (larger text, simplified Today, fewer cards; pulled forward from v1.2 for Medicare-age users); history import from CSV; welcome-offer and value-demo experiments (16 §6); the monthly → annual upgrade prompt (16 §4.4); web checkout polish, recipes + "30-day protein reset" program, streak sharing cards, water widget intents, first paywall experiment winners |
+| v1.2 (M3) | "Keep it off" maintenance program; caregiver share link |
 | v1.3 (M4–M5) | Clinic Edition (clinic code, consent, sync of minimal metrics — see 14-clinic-edition.md). The patient side ships dark behind `features.clinic_enabled` in the holiday build if the clinic gate passes by mid-November (00-decisions §9); UK/CA/AU storefronts |
 | v1.4 (M7) | Spanish localization |
 | Later | Weekly AI insights, lab-results log, Apple Watch complication, iPad, Android |

@@ -28,12 +28,12 @@ A can be built fully against `MockAIClient` (03 §8.10), so it is never blocked 
 | H4 | Subscribe to Claude Pro ($20) for Claude Code. | — | Day 1 |
 | H5 | Create 3 TikTok + 3 Instagram accounts (handles in 12-content-playbook.md), 1 YouTube channel, 1 Facebook page. Phone-verify each. | Accounts | Day 1–2 |
 | H6 | After H3: App Store Connect → Agreements/Tax/Banking (Paid Apps), enroll in the **Small Business Program**, create the app record and bundle IDs (app + widgets) with App Group + HealthKit + Associated Domains capabilities. | App ID, SKU | Day 3 |
-| H7 | Create the subscription group and all 5 products (05 §1) with intro offers; 3 sandbox testers; generate the In-App Purchase key (.p8). Only the 3 standard products (annual, monthly, weekly) get attached to v1.0; the 2 promo annuals are submitted on their own after approval, by Fri 6 Nov (05 §1). | Product IDs ready | Day 4 |
+| H7 | Create the subscription group and all 5 products (05 §1) with intro offers; 3 sandbox testers; generate the In-App Purchase key (.p8). Only the 3 standard products (annual, monthly, weekly) get attached to v1.0; the 2 promo annuals are submitted on their own after approval, by Fri 6 Nov (05 §1). Turn on Billing Grace Period (05 §1). | Product IDs ready | Day 4 |
 | H8 | RevenueCat: create account/project, add the iOS app, upload the .p8, create entitlement `premium` and offerings (05 §2). Copy the **public SDK key** → `ios/Config/*.xcconfig` (`RC_PUBLIC_KEY`); create a **secret API key** → Worker secret `REVENUECAT_SECRET_KEY`. Paste RevenueCat's App Store Server Notifications URL into App Store Connect. | Keys | Day 4 |
 | H9 | PostHog (US Cloud): projects `pillpath-dev`, `pillpath-prod`; in project settings turn **off** autocapture, session replay, heatmaps, surveys; set data retention to 12 months. Keys → xcconfig. | Keys | Day 4 |
 | H10 | Cloudflare: `wrangler login` on the machine running workstream B; create a Turnstile widget for `<domain>` (site key → web, secret → Worker). | — | Day 2 |
 | H11 | Anthropic Console: create an API key for the Worker, set a **monthly spend limit** (start $100) and a usage alert. Give the key only to `wrangler secret put ANTHROPIC_API_KEY`. Before each month, raise the limit to about twice that month's AI line in the model (15 §1.1: Nov ≈ $800, Dec ≈ $2.3k, Jan ≈ $5.6k). | Key in Worker | Day 5 |
-| H12 | Stripe account (sole proprietor is fine until the LLC) and connect it to RevenueCat Web Billing; create the Web Purchase Link (05 §2). | `web_purchase_url` → remote config | Day 12 |
+| H12 | Stripe account (sole proprietor is fine until the LLC) and connect it to RevenueCat Web Billing; create the Web Purchase Link (05 §2); make Apple Pay the default payment method (05 §6). | `web_purchase_url` → remote config | Day 12 |
 | H13 | Plate eval ground truth: photograph and weigh 30 home meals + collect 15 packaged/restaurant items + 5 tricky + 10 non-food photos (04 §6.1). | `prompts/evals/plate_truth.csv` + images | Days 5–12 |
 | H14 | Recruit a registered dietitian (ideally an RD who posts GLP-1 nutrition content, signed as one of the seed creators) for the **pre-launch content review**. Budget is $0 at this point: free lifetime premium plus pay on the creator terms, settled from the first Apple payout (Fri 4 Dec). **Days 1–3:** the claims bank (12 Appendix A) and the 60 slideshow outlines, about 3–5 hours (12 §14.7), because posts start on Day 2 and only no-claims posts go up before sign-off. **Days 8–15:** `content/tips.json`, `prompts/*`, the red-flag list and the free web tools. | Sign-off in `docs/medical-review-log.md` | Days 1–3 and 8–15 |
 | H15 | Physical test iPhone (any iPhone XS or newer; one with Dynamic Island if possible). Install TestFlight. | — | Day 10 |
@@ -59,9 +59,9 @@ A can be built fully against `MockAIClient` (03 §8.10), so it is never blocked 
 
 ### Milestone A-M2 — Onboarding and the daily loop (Days 5–9)
 
-- [ ] **A5 Onboarding** — 01 §2 (all 16 screens), 03 §5.3. `OnboardingFlow`, `OnboardingDraft`, per-screen views, validation, plan reveal, save-once on screen 16.
+- [ ] **A5 Onboarding** — 01 §2 (all 16 screens), 03 §5.3, 16 §2. `OnboardingFlow`, `OnboardingDraft`, per-screen views, validation, plan reveal (with the morning preview animation and "Your first 4 weeks"), save-once on screen 16. Screen 15 shows the computed values line by line.
   AC: UI test completes onboarding for each medication family (30-min pill, Foundayo, shot, custom); saved profile/medication/reminders match inputs; back navigation keeps answers; no dose suggestion anywhere; the consent screen (screen 2) precedes every health question; no analytics request before it is answered and none at all if the user chose "Don't share".
-- [ ] **A6 Notifications** — 01 §7, 03 §8.1. Categories/actions, planner diffing, discreet mode, daily cap, quiet hours, "I took it" action flow.
+- [ ] **A6 Notifications** — 01 §7, 03 §8.1. Categories/actions, planner diffing, discreet mode, daily cap, quiet hours, "I took it" action flow. `trial.ending` fires 48 h before trial end.
   AC: planner tests cover cap/priority/quiet hours/discreet; on device, every notification type fires via the Debug menu "Fire all now"; "I took it" from a notification logs the dose and starts the timer.
 - [ ] **A7 Dose card** — 01 §4.2. All states for 30-min pill, Foundayo, weekly shot (with site sheet), custom; undo; late; "When?" sheet.
   AC: snapshot of each state (Debug menu clock override); logging a Wegovy-pill dose schedules `dose.eatnow` at +30:00; undo cancels it; site rotation suggestion correct.
@@ -69,7 +69,7 @@ A can be built fully against `MockAIClient` (03 §8.10), so it is never blocked 
   AC: on a physical device the activity appears within 1 s of logging, counts down, switches to "You can eat now ✓" after 30:00 without the app open, ends on undo and on next app open after +15 min.
 - [ ] **A9 Widgets** — 03 §8.4. `NextDoseWidget`, `ProteinWidget` (interactive +8 oz and "I took my pill"), discreet mode.
   AC: widgets refresh within 2 s after any relevant write; interactive buttons work from the Home Screen and Lock Screen (where supported); no medication names in discreet mode.
-- [ ] **A10 Today cards** — 01 §4.3–4.8, 4.10. Protein card + manual add, water card, food-noise check-in, side-effect quick log with `RedFlagDetector` (03 §5.8) + `RedFlagCard` (all 5 templates), coach teaser, first-day card.
+- [ ] **A10 Today cards** — 01 §4.3–4.12. Protein card + manual add, water card, food-noise check-in, side-effect quick log with `RedFlagDetector` (03 §5.8) + `RedFlagCard` (all 5 templates), coach teaser, first-day card, first-win flow and "Getting started" card, trial-week recap card.
   AC: Swift tests load `prompts/evals/redflag_vectors.json` (copied into the test bundle) and pass 70/70; severe side-effect entries show the URGENT card; ring animation respects Reduce Motion.
 - [ ] **A11 Tips** — 03 §5.4. `TipEngine`, bundle `content/tips.json` (after RD review), `TipHistory`, thumbs.
   AC: selection tests (symptom priority, 14-day no-repeat, thumbs-down exclusion, stable daily pick).
@@ -101,7 +101,7 @@ A can be built fully against `MockAIClient` (03 §8.10), so it is never blocked 
   AC: 2-page Letter PDF matches the section list; footer disclaimer on every page; opens in Quick Look and prints.
 - [ ] **A22 Purchases and gating** — 03 §8.8, 05. `PurchaseService`, root gating (01 §1), restore, offer-code sheet, manage subscriptions, customer-info stream, billing-issue banner.
   AC: with the StoreKit config file: buy each plan, trial flow, restore, expiry (accelerated time) returns to paywall; sandbox on device works; entitlement flips without relaunch; a custom offer code redeems through the in-app sheet on the current iOS, and if the sheet rejects a valid custom code (a reported iOS 26 issue), the app falls back to opening the redemption URL (05 §7).
-- [ ] **A23 Paywall A and B** — 05 §3–6, 01 §3. Eligibility-aware copy, disclosure text, promo offering rendering, US-only web link, success sheet, "plan ready" notification when abandoned.
+- [ ] **A23 Paywall A and B** — 05 §3–6, 01 §3, 16 §3. Eligibility-aware copy, personalization from onboarding answers and the creator line, "Due today: $0.00", the trial-reminder button, the annual card (billed amount prominent, per-period line, exact savings badge), disclosure text, promo offering rendering, US-only web link, success sheet → first win, "plan ready" notification when abandoned. No toggle, no decline-time discount, no countdown, no user counts (16 §7).
   AC: UI tests for eligible and ineligible annual; storefront gating verified by switching the StoreKit config storefront; text matches 05 §5 exactly; no close button; Restore/Terms/Privacy/Have a code present.
 - [ ] **A24 Experiments and attributes** — 05 §8–9, 03 §6.
   AC: variant assignment stable across launches; `pw_variant`, `attr_source`, `attr_creator`, `app_version` visible on the RevenueCat customer; no health values in attributes.
@@ -221,6 +221,6 @@ Hotfix policy: crash-free sessions < 99.5% or any safety bug → hotfix build th
 
 ## v1.1–v1.3 ticket outlines (detail them when you start)
 
-- **v1.1 (M2):** App Attest (03 §10.8) · recipes + "30-day protein reset" · streak share cards (if cut) · reel (if cut) · water widget intents · price experiment product `annual.p59`.
-- **v1.2 (M3):** "Keep it off" maintenance program · Senior mode (larger text, simplified Today, caregiver share link) · win-back offer UI.
+- **v1.1 (M2):** **AlarmKit pill alarm and "You can eat now" alarm on iOS 26+, with notifications as the fallback (17 §3.3; 03 §8.1)** · **Simple mode** (larger text, simplified Today, fewer cards; 17 §8) · history import from CSV · welcome-offer experiment (`welcome` offering, 16 §4.3) · monthly → annual upgrade prompt (16 §4.4) · sample-plate value demo arm (16 §6) · App Attest (03 §10.8) · recipes + "30-day protein reset" · streak share cards (if cut) · reel (if cut) · water widget intents · price experiment product `annual.p59`.
+- **v1.2 (M3):** "Keep it off" maintenance program · caregiver share link · win-back offer UI.
 - **v1.3 (M4–M5):** Clinic Edition patient side (clinic code, consent, minimal-metrics sync) + dashboard (14-clinic-edition.md) · UK/CA/AU storefronts. **Timing (00-decisions §9):** if the clinic gate passes by Fri 13 Nov, build from Mon 16 Nov and ship the patient side dark behind `features.clinic_enabled` in the holiday build (submitted by Fri 18 Dec); pilots start Mon 4 Jan 2027 and clinics start paying in February. If the gate passes later, ship it in the first January build.

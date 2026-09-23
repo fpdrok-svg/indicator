@@ -42,6 +42,8 @@ Everything a Claude Code session needs to build it is written down here. Where t
 | [`docs/13-creator-program.md`](docs/13-creator-program.md) | Creator sourcing, offers, pay formulas, payout calendar, compliance, tracking |
 | [`docs/14-clinic-edition.md`](docs/14-clinic-edition.md) | B2B Clinic Edition: product, HIPAA-ready lane, pricing, sales, gate and timeline |
 | [`docs/15-financial-model.md`](docs/15-financial-model.md) | The 12-month model: assumptions, outputs, scenarios, sensitivity, cash, unit economics |
+| [`docs/16-conversion-playbook.md`](docs/16-conversion-playbook.md) | How onboarding and the paywall get people to pay: the evidence, exact screen tactics, experiments, and the never list |
+| [`docs/17-competitive-strategy.md`](docs/17-competitive-strategy.md) | Competitors (MeAgain, Shotsy, Noom, MyFitnessPal, Apple and others), our wedge and positioning, channel battles, war-gaming, monitoring |
 | [`prompts/`](prompts/) | AI system prompts, output schema, red-flag rules and keywords, evals (70 red-flag vectors, 120 coach prompts) |
 | [`content/`](content/) | 150 hooks, 60 slideshow outlines, 30-day calendar, 100 in-app tips, 20 coach quick replies, creator brief and tracker template |
 | [`legal/`](legal/) | Drafts: privacy policy, consumer health data policy, terms, in-app disclosure strings, creator agreement. **Lawyer review required.** |
@@ -55,11 +57,11 @@ Everything a Claude Code session needs to build it is written down here. Where t
 | Workstream | Read, in this order |
 |---|---|
 | **Everyone** | `CLAUDE.md` → `docs/00-decisions.md` → this file |
-| **A — iOS (Xcode session)** | 01 (all) → 02 → 03 §2–§9 → 04 §4 (client red-flag layer) → 05 §3–§7 → 07 → 06 §3–§4 and §7 → 08 section A → 09. Load `prompts/redflag_keywords.json`, `prompts/evals/redflag_vectors.json`, `content/tips.json` and `content/coach_quick_replies.json` into the app bundle and tests as 03 says. Copy strings from `legal/in-app-disclosures.md`. |
+| **A — iOS (Xcode session)** | 01 (all) → 02 → 03 §2–§9 → 04 §4 (client red-flag layer) → 05 §3–§7 → **16 §2–§4 and §7** → 07 → 06 §3–§4 and §7 → 08 section A → 09. Load `prompts/redflag_keywords.json`, `prompts/evals/redflag_vectors.json`, `content/tips.json` and `content/coach_quick_replies.json` into the app bundle and tests as 03 says. Copy strings from `legal/in-app-disclosures.md`. |
 | **B — API (Worker)** | 03 §10 → 04 (all) → `prompts/*` → 06 §5–§6 → 08 section B. **Load the `claude-api` skill** before B4, B5, B10 and B11. |
 | **C — Website** | 03 §11 → 02 → 12 §10 and §14 (content rules) → `legal/*` → 13 (Creators page) → 14 §10.2 (Clinics page) → 08 section C |
 | **D — Growth tools** | 12 §13.3 (slideshow factory contract) → 12 §5.5 (hook tracker) → 13 §5.5 and §10 (payouts) → 07 §5 (digest) → 08 section D |
-| **Founder** | 11 → 15 → 08 section H → 12 → 13 → 10 → 14 → `legal/*` → 06 |
+| **Founder** | 11 → 15 → 16 → 17 → 08 section H → 12 → 13 → 10 → 14 → `legal/*` → 06 |
 
 ---
 
@@ -88,7 +90,7 @@ From 08 section H, with dates (Day 1 = Mon 28 Sep 2026):
 4. **Standard Apple EULA or custom Terms** (`legal/terms-of-service.md`, top note).
 5. **Backups** (00 §2 recommends including data in the user's own device backups): confirm with counsel.
 6. **Model tier changes** after evals (04 §1). The plan starts every AI feature on the largest tier.
-7. **Every `[confirm: …]` marker** in `legal/` (74) and `docs/10` (10): `grep -rn "\[confirm" pillpath/`.
+7. **Every `[confirm: …]` marker** in `legal/` (73) and `docs/10` (10): `grep -rn "\[confirm" pillpath/`.
 
 ---
 
