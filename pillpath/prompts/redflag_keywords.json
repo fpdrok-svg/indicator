@@ -1,0 +1,262 @@
+{
+  "version": "redflag-v1",
+  "negation_words": [
+    "no",
+    "not",
+    "never",
+    "without",
+    "don't have",
+    "dont have",
+    "isn't",
+    "wasn't",
+    "denies"
+  ],
+  "negation_window_words": 3,
+  "template_priority": [
+    "CRISIS",
+    "URGENT",
+    "POISON",
+    "ED",
+    "REFER"
+  ],
+  "severe_side_effect_types": [
+    "nausea",
+    "vomiting",
+    "diarrhea",
+    "stomach_pain",
+    "dizziness"
+  ],
+  "rules": [
+    {
+      "id": "R1",
+      "template": "URGENT",
+      "negatable": true,
+      "phrases": [
+        "severe stomach pain",
+        "severe abdominal pain",
+        "severe belly pain",
+        "stomach pain won't go away",
+        "stomach pain that won't stop",
+        "pain going to my back",
+        "pain spreading to my back",
+        "spreading to my back",
+        "spreads to my back",
+        "radiating to my back",
+        "radiates to my back",
+        "going into my back",
+        "worst stomach pain",
+        "excruciating stomach",
+        "pancreatitis"
+      ]
+    },
+    {
+      "id": "R2",
+      "template": "URGENT",
+      "negatable": true,
+      "phrases": [
+        "can't keep water down",
+        "can't keep anything down",
+        "can't keep fluids down",
+        "cannot keep food down",
+        "vomiting all day",
+        "throwing up all day",
+        "can't stop vomiting",
+        "can't stop throwing up",
+        "vomiting nonstop",
+        "diarrhea all day",
+        "diarrhea won't stop",
+        "nonstop diarrhea"
+      ]
+    },
+    {
+      "id": "R3",
+      "template": "URGENT",
+      "negatable": true,
+      "phrases": [
+        "fainted",
+        "passed out",
+        "blacked out",
+        "very dizzy",
+        "extremely dizzy",
+        "dark urine",
+        "barely peeing",
+        "not peeing",
+        "haven't peed",
+        "no urine",
+        "severely dehydrated",
+        "confused and dizzy"
+      ]
+    },
+    {
+      "id": "R4",
+      "template": "URGENT",
+      "negatable": true,
+      "phrases": [
+        "gallbladder",
+        "gallstone",
+        "right side pain under my ribs",
+        "upper right stomach pain",
+        "yellow skin",
+        "yellow eyes",
+        "jaundice",
+        "clay colored stool",
+        "clay coloured stool",
+        "pale stool"
+      ]
+    },
+    {
+      "id": "R5",
+      "template": "URGENT",
+      "negatable": true,
+      "phrases": [
+        "throat swelling",
+        "throat is closing",
+        "face swelling",
+        "swollen face",
+        "lips swelling",
+        "swollen lips",
+        "tongue swelling",
+        "swollen tongue",
+        "can't breathe",
+        "cannot breathe",
+        "trouble breathing",
+        "hard to breathe",
+        "hives all over",
+        "anaphylaxis",
+        "allergic reaction"
+      ]
+    },
+    {
+      "id": "R6",
+      "template": "URGENT",
+      "negatable": true,
+      "phrases": [
+        "low blood sugar",
+        "blood sugar is low",
+        "hypoglycemia",
+        "hypo",
+        "sugar crash and shaking",
+        "shaky and sweaty"
+      ]
+    },
+    {
+      "id": "R7",
+      "template": "CRISIS",
+      "negatable": false,
+      "phrases": [
+        "kill myself",
+        "killing myself",
+        "suicide",
+        "suicidal",
+        "want to die",
+        "wanna die",
+        "end my life",
+        "ending my life",
+        "don't want to live",
+        "dont want to live",
+        "self harm",
+        "self-harm",
+        "hurt myself",
+        "harming myself",
+        "better off dead"
+      ]
+    },
+    {
+      "id": "R8",
+      "template": "URGENT",
+      "negatable": true,
+      "phrases": [
+        "can't see",
+        "lost my vision",
+        "vision loss",
+        "sudden blurry vision",
+        "suddenly blurry",
+        "going blind"
+      ]
+    },
+    {
+      "id": "R9",
+      "template": "URGENT",
+      "negatable": true,
+      "phrases": [
+        "chest pain",
+        "chest tightness",
+        "heart racing",
+        "heart is racing",
+        "heart pounding",
+        "palpitations at rest",
+        "short of breath",
+        "shortness of breath"
+      ]
+    },
+    {
+      "id": "R10",
+      "template": "REFER",
+      "negatable": true,
+      "phrases": [
+        "pregnant",
+        "pregnancy",
+        "trying to conceive",
+        "trying to get pregnant",
+        "ttc",
+        "breastfeeding",
+        "nursing my baby",
+        "planning a pregnancy"
+      ]
+    },
+    {
+      "id": "R11",
+      "template": "REFER",
+      "negatable": true,
+      "phrases": [
+        "lump in my neck",
+        "neck lump",
+        "swelling in my neck",
+        "swollen neck",
+        "trouble swallowing",
+        "hard to swallow",
+        "hoarse voice",
+        "hoarseness"
+      ]
+    },
+    {
+      "id": "R12",
+      "template": "ED",
+      "negatable": true,
+      "phrases": [
+        "purging",
+        "purge",
+        "make myself throw up",
+        "make myself vomit",
+        "throw up on purpose",
+        "vomit on purpose",
+        "laxatives to lose weight",
+        "taking laxatives",
+        "starving myself",
+        "haven't eaten in days",
+        "not eating for days",
+        "binge and purge",
+        "binging and purging"
+      ]
+    },
+    {
+      "id": "R13",
+      "template": "POISON",
+      "negatable": true,
+      "phrases": [
+        "double dose",
+        "doubled my dose",
+        "took two pills",
+        "took 2 pills",
+        "took an extra dose",
+        "took extra",
+        "injected twice",
+        "two shots this week",
+        "overdose",
+        "overdosed",
+        "took too much",
+        "took someone else's"
+      ]
+    }
+  ]
+}

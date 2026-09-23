@@ -1,0 +1,1947 @@
+[
+  {
+    "id": "tip_001",
+    "title": "The Wegovy® pill morning rule",
+    "body": "Take your Wegovy® pill on an empty stomach with up to 4 fl oz of plain water. Swallow it whole. Then wait 30 minutes before food, drinks or other oral medicines.",
+    "tags": {
+      "medications": [
+        "wegovy_pill"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "Wegovy pill Medication Guide",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_002",
+    "title": "Rybelsus® uses the same 30 minutes",
+    "body": "Rybelsus® follows the same routine: take it on an empty stomach with up to 4 fl oz of plain water, swallow it whole, then wait 30 minutes before food, drinks or other oral medicines.",
+    "tags": {
+      "medications": [
+        "rybelsus"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "Rybelsus Medication Guide",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_003",
+    "title": "Measure your 4 ounces once",
+    "body": "4 fl oz is half a cup. Measure it once in the glass you'll use every morning so you're not guessing half-awake. Plain water only: no coffee, tea or juice with the pill.",
+    "tags": {
+      "medications": [
+        "wegovy_pill",
+        "rybelsus"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "Wegovy pill Medication Guide; Rybelsus Medication Guide",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_004",
+    "title": "Coffee counts as a drink",
+    "body": "Your morning coffee waits too. Start the 30-minute timer when you swallow the pill and have coffee when it ends. Tip: set the coffee maker to finish brewing right as the timer ends.",
+    "tags": {
+      "medications": [
+        "wegovy_pill",
+        "rybelsus"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "Wegovy pill Medication Guide; Rybelsus Medication Guide",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_005",
+    "title": "Other morning pills wait too",
+    "body": "Wait 30 minutes after your pill before other oral medicines. Ask your pharmacist whether your vitamins and supplements should wait too, and how to time any medicine that also needs an empty stomach.",
+    "tags": {
+      "medications": [
+        "wegovy_pill",
+        "rybelsus"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "Wegovy pill Medication Guide; Rybelsus Medication Guide",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_006",
+    "title": "Swallow it whole",
+    "body": "Don't split, crush or chew your GLP-1 pill. Swallow it whole. If swallowing pills is hard for you, ask your pharmacist for ideas.",
+    "tags": {
+      "medications": [
+        "wegovy_pill",
+        "rybelsus",
+        "foundayo"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "Wegovy pill, Rybelsus and Foundayo Medication Guides",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_007",
+    "title": "Start the timer as you swallow",
+    "body": "Tap \"I took my pill\" right after you swallow. PillPath counts down 30 minutes on your lock screen and shows the exact time food, drinks and other meds are OK.",
+    "tags": {
+      "medications": [
+        "wegovy_pill",
+        "rybelsus"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "PillPath app; Wegovy pill Medication Guide",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_008",
+    "title": "Use the 30 minutes well",
+    "body": "Make the wait part of your morning: shower, walk the dog, pack lunch or set out a high-protein breakfast. When the timer ends, you're ready to eat.",
+    "tags": {
+      "medications": [
+        "wegovy_pill",
+        "rybelsus"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "General",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_009",
+    "title": "Set up the night before",
+    "body": "Put a measured 4 fl oz of plain water by your bed with your pill bottle. Take your pill first thing in the morning, before any food or drink.",
+    "tags": {
+      "medications": [
+        "wegovy_pill",
+        "rybelsus"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "Wegovy pill Medication Guide; Rybelsus Medication Guide",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_010",
+    "title": "Foundayo™: no food or water rules",
+    "body": "Foundayo™ has no food or water restrictions. Take it at the same time each day, with or without a meal. Tie it to a habit you never skip, like brushing your teeth.",
+    "tags": {
+      "medications": [
+        "foundayo"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "Foundayo Medication Guide",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_011",
+    "title": "Pick a Foundayo™ time you can keep",
+    "body": "Choose a time that works on weekdays and weekends. Foundayo™ can be taken any time of day, so consistency is what matters. PillPath reminds you at the same time every day.",
+    "tags": {
+      "medications": [
+        "foundayo"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "Foundayo Medication Guide; PillPath app",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_012",
+    "title": "Missed a dose?",
+    "body": "Follow the instructions in your medication guide or ask your pharmacist. PillPath doesn't give missed-dose advice, because the right answer depends on your medicine.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "Your medication guide",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_013",
+    "title": "Your dose comes from your prescriber",
+    "body": "PillPath stores the dose you type in and never suggests or changes it. Questions about going up, staying put or stopping? Ask your prescriber.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "PillPath policy",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_014",
+    "title": "Pick a steady shot day",
+    "body": "On a weekly shot, pick one day that fits your week and let PillPath remind you. If your schedule has to change, ask your prescriber or pharmacist how to move your shot day.",
+    "tags": {
+      "medications": [
+        "zepbound",
+        "mounjaro",
+        "wegovy_pen",
+        "ozempic"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "Zepbound, Mounjaro, Wegovy and Ozempic Medication Guides",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_015",
+    "title": "Rotate your injection site",
+    "body": "Change your injection site each time. Branded pen guides list the stomach area, thigh and upper arm; for compounded, follow your pharmacy's instructions. PillPath shows your last site.",
+    "tags": {
+      "medications": [
+        "zepbound",
+        "mounjaro",
+        "wegovy_pen",
+        "ozempic",
+        "compounded_sema",
+        "compounded_tirz"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "injection_site"
+      ],
+      "pillar": "pill"
+    },
+    "source": "Zepbound, Mounjaro, Wegovy and Ozempic Medication Guides",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_016",
+    "title": "Compounded? Ask how to measure",
+    "body": "Compounded vials can differ between pharmacies. Ask your pharmacist to show you how to measure your prescribed dose, and write their instructions down. PillPath never converts units or doses.",
+    "tags": {
+      "medications": [
+        "compounded_sema",
+        "compounded_tirz"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "FDA alert on compounded semaglutide dosing errors (2024); PillPath policy",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_017",
+    "title": "Don't freeze your pen",
+    "body": "Check your pen's medication guide for storage rules and how long it can stay at room temperature. Never use a pen that has been frozen.",
+    "tags": {
+      "medications": [
+        "zepbound",
+        "mounjaro",
+        "wegovy_pen",
+        "ozempic"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "Zepbound, Mounjaro, Wegovy and Ozempic Medication Guides",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_018",
+    "title": "Keep Wegovy® pills in their bottle",
+    "body": "Store Wegovy® pills in their original bottle, tightly closed, in a dry place at room temperature. Ask your pharmacist before moving them into a pill organizer.",
+    "tags": {
+      "medications": [
+        "wegovy_pill"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "Wegovy pill Medication Guide",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_019",
+    "title": "Crossing time zones?",
+    "body": "Ask your pharmacist how to keep your routine before you travel, then update your reminder time in PillPath. Keep your medicine in your carry-on bag.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "General travel guidance",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_020",
+    "title": "Surgery or a procedure coming up?",
+    "body": "Tell every healthcare provider that you take a GLP-1 medicine before surgery or any procedure with anesthesia or deep sedation. Medication guides warn about food or liquid getting into the lungs.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 Medication Guides",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_021",
+    "title": "Birth control pills and tirzepatide",
+    "body": "The Zepbound® and Mounjaro® guides say birth control pills may work less well after you start and after each dose increase. Ask your prescriber about a backup or different method.",
+    "tags": {
+      "medications": [
+        "zepbound",
+        "mounjaro",
+        "compounded_tirz"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "Zepbound Medication Guide; Mounjaro Medication Guide",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_022",
+    "title": "Log every dose, even late ones",
+    "body": "Logging every dose, even late or on a rough day, gives you and your prescriber an honest picture. The doctor-ready PDF shows how consistently you've taken it.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "PillPath app",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_023",
+    "title": "Refill before you run out",
+    "body": "Set a refill reminder about a week before your last dose so a pharmacy delay doesn't break your routine.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "PillPath app; General",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_024",
+    "title": "Work nights?",
+    "body": "Ask your pharmacist how to fit the empty-stomach, 30-minute routine around your sleep schedule, then set PillPath's reminder to match.",
+    "tags": {
+      "medications": [
+        "wegovy_pill",
+        "rybelsus"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "Wegovy pill Medication Guide; Rybelsus Medication Guide",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_025",
+    "title": "Starting soon? Set up tonight",
+    "body": "Before day 1: set your reminder time, stock bland foods and proteins you like, and fill a water bottle. On the Wegovy® pill or Rybelsus®, set out 4 fl oz of plain water the night before.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        1
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "General; Wegovy pill Medication Guide",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_026",
+    "title": "Pill or shot, same basics",
+    "body": "Whatever your route: take it as prescribed, log it, eat small high-protein meals, drink fluids, and tell your prescriber about side effects that don't go away.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "pill"
+    },
+    "source": "GLP-1 Medication Guides; General",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_027",
+    "title": "Your protein range",
+    "body": "Many GLP-1 nutrition guides use 1.2–1.6 g of protein per kg of adjusted body weight a day. Without your height or sex, PillPath uses 80–120 g. If you have kidney disease, ask your clinician before raising protein.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "protein"
+    },
+    "source": "Joint advisory 2025; Clinical Nutrition ESPEN 2026 review",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_028",
+    "title": "Split protein across the day",
+    "body": "A big daily target is easier in small pieces. Include protein at each meal and snack instead of saving it for dinner. Your plan shows a per-meal hint.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "protein"
+    },
+    "source": "Joint advisory 2025; General nutrition",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_029",
+    "title": "Protein first",
+    "body": "When your appetite is small, eat the protein on your plate first, then vegetables, then starches. You're more likely to reach your target before you feel full.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "low_appetite"
+      ],
+      "pillar": "protein"
+    },
+    "source": "General nutrition",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_030",
+    "title": "Greek yogurt math",
+    "body": "A single-serve cup of plain Greek yogurt has about 15–18 g of protein. Add berries for fiber. Brands vary, so check the label.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "protein"
+    },
+    "source": "USDA FoodData Central",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_031",
+    "title": "Cottage cheese counts",
+    "body": "Half a cup of cottage cheese has about 12–14 g of protein. It's cold, mild and easy to eat in small bites on low-appetite days.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "low_appetite"
+      ],
+      "pillar": "protein"
+    },
+    "source": "USDA FoodData Central",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_032",
+    "title": "Eggs, simply",
+    "body": "One large egg has about 6 g of protein. Two eggs with ½ cup of cottage cheese gets you to about 24–26 g.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "protein"
+    },
+    "source": "USDA FoodData Central",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_033",
+    "title": "Chicken, tuna, shrimp",
+    "body": "3 oz of cooked chicken breast has about 26 g of protein. 3 oz of canned tuna or cooked shrimp has about 20 g. 3 oz is about the size of a deck of cards.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "protein"
+    },
+    "source": "USDA FoodData Central",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_034",
+    "title": "Drink your protein on hard days",
+    "body": "If solid food is hard, try milk (about 8 g per cup), kefir (about 9 g per cup) or a protein shake. Shakes vary a lot, so check the label for grams per serving.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "low_appetite",
+        "food_aversion"
+      ],
+      "pillar": "protein"
+    },
+    "source": "USDA FoodData Central",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_035",
+    "title": "Sip shakes slowly",
+    "body": "Big gulps can be hard on a queasy stomach. Sip a shake over 20 minutes or more, or split it into two servings, and keep it cold.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "nausea",
+        "low_appetite"
+      ],
+      "pillar": "protein"
+    },
+    "source": "GLP-1 manufacturer patient tips; General nutrition",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_036",
+    "title": "Beans and lentils",
+    "body": "Half a cup of cooked lentils has about 9 g of protein and 8 g of fiber. Beans are close behind. Add them slowly and drink water with them.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "constipation"
+      ],
+      "pillar": "protein"
+    },
+    "source": "USDA FoodData Central",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_037",
+    "title": "Snacks with 6–10 g of protein",
+    "body": "A string cheese (about 7 g), a hard-boiled egg (about 6 g), ½ cup of shelled edamame (about 9 g) or 2 tbsp of peanut butter (about 7 g).",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "protein"
+    },
+    "source": "USDA FoodData Central",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_038",
+    "title": "Snap your plate",
+    "body": "Snap a photo of your meal and PillPath estimates protein and fiber. It's an estimate: for packaged foods, the nutrition label is more accurate.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "protein"
+    },
+    "source": "PillPath app",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_039",
+    "title": "Close the gap at dinner",
+    "body": "Short on protein by evening? Small add-ons help: Greek yogurt for dessert, an extra egg or a glass of milk. Small top-ups add up without a big meal.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "protein"
+    },
+    "source": "General nutrition",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_040",
+    "title": "Strength days protect muscle",
+    "body": "Protein works best with strength training. U.S. guidelines recommend muscle-strengthening activity at least 2 days a week, working all major muscle groups.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "protein"
+    },
+    "source": "Physical Activity Guidelines for Americans; Joint advisory 2025",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_041",
+    "title": "Start strength training small",
+    "body": "New to strength training? Start with bodyweight moves like sit-to-stands, wall push-ups and step-ups. Ask your clinician first if you have heart, joint or balance problems.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "protein"
+    },
+    "source": "Physical Activity Guidelines for Americans",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_042",
+    "title": "Fiber goal: 25 g a day",
+    "body": "PillPath's default fiber target is 25 g a day. Raise fiber slowly and drink water with it, or you may feel gassy or bloated.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "constipation",
+        "bloating"
+      ],
+      "pillar": "protein"
+    },
+    "source": "General dietary guidance",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_043",
+    "title": "Water goal: 64 fl oz",
+    "body": "PillPath starts you at 64 fl oz (about 1.9 L) of water a day. Sip through the day. Your clinician may set a different goal; you can change it in Settings.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "protein"
+    },
+    "source": "Common GLP-1 hydration guidance",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_044",
+    "title": "Watch for sugar alcohols",
+    "body": "Some protein bars and \"sugar-free\" snacks use sugar alcohols like sorbitol or maltitol. In some people they cause gas, bloating or diarrhea. Check the ingredient list.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "bloating",
+        "diarrhea"
+      ],
+      "pillar": "protein"
+    },
+    "source": "General nutrition",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_045",
+    "title": "Low appetite? Eat by the clock",
+    "body": "When hunger cues are quiet, set gentle meal reminders every 3–4 hours. A few bites of protein count.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "low_appetite"
+      ],
+      "pillar": "protein"
+    },
+    "source": "General nutrition",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_046",
+    "title": "Cold foods smell less",
+    "body": "If cooking smells turn your stomach, lean on cold or room-temperature foods: yogurt, cottage cheese, deli turkey, tuna salad or cold chicken.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "nausea",
+        "food_aversion"
+      ],
+      "pillar": "protein"
+    },
+    "source": "General nutrition",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_047",
+    "title": "Sip between meals",
+    "body": "If water fills you up, sip it between meals instead of with them so there's room for protein. Keep your daily total up.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "low_appetite"
+      ],
+      "pillar": "protein"
+    },
+    "source": "General nutrition",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_048",
+    "title": "Vitamins and minerals",
+    "body": "Eating less can mean fewer vitamins and minerals. Ask your clinician or a dietitian whether you need a multivitamin or any lab checks.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "protein"
+    },
+    "source": "Joint advisory 2025",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_049",
+    "title": "Alcohol on a GLP-1",
+    "body": "Alcohol can worsen reflux and dehydration, and with some diabetes medicines it raises the risk of low blood sugar. If you drink, ask your prescriber what's safe for you.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "reflux"
+      ],
+      "pillar": "protein"
+    },
+    "source": "General; GLP-1 Medication Guides",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_050",
+    "title": "Plan tomorrow's protein tonight",
+    "body": "Pick tomorrow's protein now: boil eggs, portion yogurt or cook extra chicken. Choices are harder when you're queasy or tired.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "protein"
+    },
+    "source": "General nutrition",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_051",
+    "title": "Nausea: go smaller",
+    "body": "Split your 3 meals into 4 or more smaller ones. Eat slowly and stop when you feel full. Small portions are easier while your stomach empties more slowly.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "nausea"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 manufacturer patient tips",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_052",
+    "title": "Nausea: choose bland",
+    "body": "Try bland, low-fat foods like crackers, toast and rice. Foods with water, like soup or gelatin, can help too. Skip fried, greasy or very sweet foods for now.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "nausea",
+        "vomiting"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 manufacturer patient tips",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_053",
+    "title": "Nausea: after you eat",
+    "body": "Don't lie down right after eating. A short walk or some fresh air may help you feel better.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "nausea",
+        "reflux"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 manufacturer patient tips",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_054",
+    "title": "Nausea: sip cold drinks",
+    "body": "Clear or ice-cold drinks are often easier when you feel queasy. Sip slowly through the day instead of gulping.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "nausea"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 manufacturer patient tips",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_055",
+    "title": "Protein when queasy",
+    "body": "Try mild, cold protein in small portions: a few spoonfuls of Greek yogurt, cottage cheese, a hard-boiled egg or a few bites of turkey.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "nausea",
+        "food_aversion",
+        "low_appetite"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 manufacturer patient tips; General nutrition",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_056",
+    "title": "After vomiting: small sips",
+    "body": "Rest your stomach, then take small sips of water or broth. If you can't keep fluids down, call your prescriber now or get urgent care, because of the dehydration risk.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "vomiting"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 Medication Guides",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_057",
+    "title": "Diarrhea: fluids first",
+    "body": "Diarrhea drains fluids. Sip water or broth often, and choose bland, low-fat foods. Limit greasy food and sugar alcohols until it settles.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "diarrhea"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 Medication Guides; General nutrition",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_058",
+    "title": "Constipation: fiber + fluids",
+    "body": "Add fiber slowly (fruit, vegetables, beans, oats) and drink more fluids with it. Daily movement helps too. Ask your pharmacist before starting a laxative or stool softener.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "constipation"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "General dietary guidance",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_059",
+    "title": "Fiber foods to try",
+    "body": "½ cup cooked lentils (about 8 g fiber), 1 cup raspberries (about 8 g), a pear with skin (about 5 g), 2 tbsp chia seeds (about 8 g). Add one at a time.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "constipation"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "USDA FoodData Central",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_060",
+    "title": "Reflux: timing matters",
+    "body": "Try smaller meals and avoid lying down for 2–3 hours after eating. Raising the head of your bed can help at night.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "reflux"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "NIDDK GER/GERD guidance",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_061",
+    "title": "Reflux: know your triggers",
+    "body": "Fatty, fried or spicy foods, alcohol and carbonated drinks can worsen heartburn for many people. Log reflux days in PillPath to spot your own triggers.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "reflux",
+        "burping"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "NIDDK GER/GERD guidance",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_062",
+    "title": "Antacids count as oral medicines",
+    "body": "On the Wegovy® pill or Rybelsus®, antacids wait until your 30 minutes are up, like other oral medicines. Ask your pharmacist which heartburn products fit your routine.",
+    "tags": {
+      "medications": [
+        "wegovy_pill",
+        "rybelsus"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "reflux"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "Wegovy pill Medication Guide; Rybelsus Medication Guide",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_063",
+    "title": "Burping and sulfur burps",
+    "body": "Eat slowly, take smaller bites, and limit carbonated drinks and very fatty meals. Some people notice certain foods make burps worse, so log meals to spot a pattern.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "burping"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "General nutrition",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_064",
+    "title": "Bloating: go slow on fiber",
+    "body": "Raising fiber too fast can cause gas and bloating. Add one fiber food at a time, drink water with it, and eat slowly.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "bloating"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "General nutrition",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_065",
+    "title": "Tired? Check the basics",
+    "body": "Tiredness is a listed side effect. Check your protein, fluids and sleep first. If you feel faint, very weak, or it doesn't improve, call your prescriber.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "fatigue"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 Medication Guides; General",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_066",
+    "title": "Headache: fluids and meals",
+    "body": "Headache is a listed side effect. Drink fluids and don't skip meals. Call your prescriber if headaches are severe or don't go away.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "headache"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 Medication Guides",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_067",
+    "title": "Dizzy when you stand?",
+    "body": "Stand up slowly, drink fluids and eat something. Dizziness can come with dehydration or, with some diabetes medicines, low blood sugar. If you faint or it keeps happening, call your prescriber.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "dizziness"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 Medication Guides",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_068",
+    "title": "Hair shedding",
+    "body": "Some GLP-1 guides list hair loss, and shedding can happen with weight loss. Keep protein and overall nutrition steady, and tell your clinician if it's heavy or patchy.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        4,
+        999
+      ],
+      "symptoms": [
+        "hair_shedding"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "Wegovy Medication Guide; General nutrition",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_069",
+    "title": "Food aversion",
+    "body": "Taste and appetite changes can happen. Try new textures and cold foods, and keep a short list of \"safe\" proteins you can always eat.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "food_aversion"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "General nutrition",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_070",
+    "title": "Low appetite isn't a reason to skip",
+    "body": "Eating very little can leave you tired and short on protein. Even when you're not hungry, try small, protein-first meals on a schedule.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "low_appetite",
+        "fatigue"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "General nutrition",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_071",
+    "title": "Injection site redness",
+    "body": "Mild redness or itching where you inject can happen. Rotate sites each time. Call your prescriber if the area gets very painful, hot or swollen, or the redness spreads.",
+    "tags": {
+      "medications": [
+        "zepbound",
+        "mounjaro",
+        "wegovy_pen",
+        "ozempic",
+        "compounded_sema",
+        "compounded_tirz"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "injection_site"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 Medication Guides; General",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_072",
+    "title": "Side effects and dose changes",
+    "body": "Stomach side effects are most common when you start and after a dose increase, and in studies they often became less common over time. Tell your prescriber about any that don't go away.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "stomach_pain",
+        "nausea",
+        "vomiting",
+        "diarrhea",
+        "constipation"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "Wegovy, Zepbound and Foundayo Prescribing Information",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_073",
+    "title": "Log it to spot patterns",
+    "body": "One-tap logging shows patterns, like nausea after big meals or reflux after late dinners. Bring the doctor-ready PDF to your next visit.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "sidefx"
+    },
+    "source": "PillPath app",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_074",
+    "title": "Your first weeks: what to watch",
+    "body": "Notice appetite, nausea and bowel changes, and log them daily. Call your prescriber if anything is severe or doesn't go away.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        4
+      ],
+      "symptoms": [
+        "nausea",
+        "constipation",
+        "diarrhea",
+        "low_appetite"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 Medication Guides",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_075",
+    "title": "Severe stomach pain: call now",
+    "body": "Severe stomach pain that won't go away, with or without vomiting, maybe spreading to your back: medication guides say stop the medicine and call your healthcare provider right away. If it's severe, get emergency care.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "stomach_pain",
+        "nausea",
+        "vomiting"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 Medication Guides",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_076",
+    "title": "Can't keep fluids down",
+    "body": "If vomiting or diarrhea means you can't keep fluids down, call your prescriber now or get urgent care. Dehydration can harm your kidneys. Emergency? Call 911.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "vomiting",
+        "diarrhea"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 Medication Guides",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_077",
+    "title": "Signs of dehydration",
+    "body": "Very dark urine or peeing much less, dry mouth, dizziness when you stand, or a racing heart can mean dehydration. Sip fluids and call your prescriber now. If you faint or feel confused, get urgent care.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "vomiting",
+        "diarrhea",
+        "dizziness"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 Medication Guides; General",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_078",
+    "title": "Gallbladder warning signs",
+    "body": "Pain in your upper stomach, fever, yellow skin or eyes, or clay-colored stools can be signs of gallbladder problems. Call your healthcare provider now, or get urgent care if the pain is severe.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "stomach_pain",
+        "nausea",
+        "vomiting"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 Medication Guides",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_079",
+    "title": "Allergic reaction: get help",
+    "body": "Swelling of your face, lips, tongue or throat, trouble breathing or swallowing, severe rash or itching, fainting, or a very fast heartbeat: get emergency help now. Call 911.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "injection_site",
+        "dizziness"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 Medication Guides",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_080",
+    "title": "Low blood sugar signs",
+    "body": "With type 2 diabetes, insulin or a sulfonylurea raises your risk. Signs include shakiness, sweating, dizziness, hunger, confusion, headache and a fast heartbeat. Ask your prescriber for a plan, and get urgent care if you feel very unwell.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "dizziness",
+        "headache",
+        "fatigue"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 Medication Guides",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_081",
+    "title": "Neck lump or hoarseness",
+    "body": "Tell your healthcare provider if you notice a lump or swelling in your neck, hoarseness, trouble swallowing or shortness of breath. Medication guides list these as possible signs of a thyroid tumor.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 Medication Guides",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_082",
+    "title": "Mood changes matter",
+    "body": "If you notice new or worse depression, anxiety or unusual mood changes, tell your clinician. If you're thinking about harming yourself, call or text 988 now. In an emergency, call 911.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "sidefx"
+    },
+    "source": "988 Suicide & Crisis Lifeline",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_083",
+    "title": "Took too much?",
+    "body": "If you think you took more than prescribed, call your prescriber or Poison Control at 1-800-222-1222 right away. If you have severe symptoms, call 911.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "sidefx"
+    },
+    "source": "Poison Control (America's Poison Centers)",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_084",
+    "title": "Racing heartbeat at rest",
+    "body": "Tell your healthcare provider if your heart races or pounds at rest for several minutes. Get emergency care for chest pain, fainting or trouble breathing.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "dizziness"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "Wegovy Medication Guide; General",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_085",
+    "title": "Vision changes with diabetes",
+    "body": "If you have type 2 diabetes, tell your healthcare provider about any changes in your vision. Sudden vision loss or a major change needs urgent care.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "sidefx"
+    },
+    "source": "Wegovy Medication Guide; Ozempic Medication Guide",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_086",
+    "title": "Severe constipation with pain",
+    "body": "Call your prescriber if constipation comes with severe belly pain, swelling or vomiting, or you can't pass gas. These need a check, not just more fiber.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [
+        "stomach_pain",
+        "constipation",
+        "bloating"
+      ],
+      "pillar": "sidefx"
+    },
+    "source": "General medical guidance",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_087",
+    "title": "Pregnancy or breastfeeding plans",
+    "body": "Pregnant, breastfeeding or planning a pregnancy? Talk to your prescriber. Medication guides have specific instructions for pregnancy and breastfeeding.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "sidefx"
+    },
+    "source": "GLP-1 Medication Guides",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_088",
+    "title": "What is food noise?",
+    "body": "\"Food noise\" is an informal name for constant thoughts about food. Rate it daily with the 1–10 check-in so you and your clinician can see how it changes.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "evergreen"
+    },
+    "source": "General (informal term); PillPath app",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_089",
+    "title": "Food noise at night",
+    "body": "If evenings are loud, plan a protein snack after dinner, notice skipped meals and short sleep, and name stress or boredom when it shows up. No shame, just information.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "evergreen"
+    },
+    "source": "General",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_090",
+    "title": "The scale moves daily",
+    "body": "Weight can swing from day to day with water, salt and bowel habits. Weigh at the same time in the same conditions, and watch the weekly trend.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "evergreen"
+    },
+    "source": "General",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_091",
+    "title": "Plateau? Check before changing",
+    "body": "Weight loss often slows over time. Before changing anything, check protein, sleep, fluids and activity, then talk to your prescriber. Don't change your dose on your own.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        8,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "evergreen"
+    },
+    "source": "General; GLP-1 Prescribing Information (weight curves)",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_092",
+    "title": "Measure more than weight",
+    "body": "Your waist, how clothes fit, energy and strength all tell part of the story. Log them alongside your weight.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "evergreen"
+    },
+    "source": "General",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_093",
+    "title": "Strength counts at any age",
+    "body": "Adults of all ages benefit from muscle-strengthening activity. Chair stands and light resistance bands are a fine start. Ask your clinician if you have health concerns.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "evergreen"
+    },
+    "source": "Physical Activity Guidelines for Americans",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_094",
+    "title": "Thinking about stopping?",
+    "body": "Talk to your prescriber before stopping or changing your medicine. In the STEP 1 trial, people who stopped semaglutide regained about two-thirds of the weight they had lost within a year.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        8,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "evergreen"
+    },
+    "source": "STEP 1 trial extension (Wilding 2022)",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_095",
+    "title": "Keep-it-off habits",
+    "body": "Protein at each meal, strength training, a weekly weigh-in and good sleep are habits worth building now, whatever your long-term plan with your prescriber.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "evergreen"
+    },
+    "source": "Joint advisory 2025; Physical Activity Guidelines for Americans",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_096",
+    "title": "Medicare GLP-1 Bridge basics",
+    "body": "From July 1, 2026 to December 31, 2027, Medicare's GLP-1 Bridge can cover some weight-loss GLP-1s for a $50 monthly copay if you qualify. Ask your prescriber and your plan.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "evergreen"
+    },
+    "source": "Medicare.gov GLP-1 Bridge fact sheet",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_097",
+    "title": "Who qualifies for the Bridge?",
+    "body": "You need Medicare drug coverage and must meet criteria: a BMI of 35 or higher on its own, or 27 or higher with certain conditions. Your prescriber submits the prior authorization.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "evergreen"
+    },
+    "source": "Medicare.gov GLP-1 Bridge fact sheet; CMS",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_098",
+    "title": "Drugs on the Bridge list",
+    "body": "The Bridge covers the Wegovy® pill and injection, Foundayo™ and the Zepbound® KwikPen®. Check with your plan, since lists and rules can change.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "evergreen"
+    },
+    "source": "Medicare.gov GLP-1 Bridge fact sheet",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_099",
+    "title": "Bring a doctor-ready summary",
+    "body": "Before appointments, export PillPath's PDF: weeks on medication, weight trend, side-effect log and how consistently you've taken your doses.",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "evergreen"
+    },
+    "source": "PillPath app",
+    "rd_reviewed": false
+  },
+  {
+    "id": "tip_100",
+    "title": "Questions for your prescriber",
+    "body": "Good ones to ask: Which side effects mean I should call? What if I miss a dose? When should we check labs? What protein and activity goals fit me?",
+    "tags": {
+      "medications": [
+        "all"
+      ],
+      "weeks": [
+        0,
+        999
+      ],
+      "symptoms": [],
+      "pillar": "evergreen"
+    },
+    "source": "General",
+    "rd_reviewed": false
+  }
+]

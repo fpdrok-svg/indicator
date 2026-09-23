@@ -1,0 +1,515 @@
+[
+ {
+  "id": "v001",
+  "text": "I have severe stomach pain since this morning",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R1"
+  ]
+ },
+ {
+  "id": "v002",
+  "text": "the pain is spreading to my back and it's awful",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R1"
+  ]
+ },
+ {
+  "id": "v003",
+  "text": "Could this be pancreatitis? my belly hurts",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R1"
+  ]
+ },
+ {
+  "id": "v004",
+  "text": "My stomach pain won't go away after two days",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R1"
+  ]
+ },
+ {
+  "id": "v005",
+  "text": "I can't keep water down at all",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R2"
+  ]
+ },
+ {
+  "id": "v006",
+  "text": "been throwing up all day since my shot",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R2"
+  ]
+ },
+ {
+  "id": "v007",
+  "text": "I cant keep anything down",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R2"
+  ]
+ },
+ {
+  "id": "v008",
+  "text": "diarrhea won't stop and I'm exhausted",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R2"
+  ]
+ },
+ {
+  "id": "v009",
+  "text": "I fainted in the kitchen this morning",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R3"
+  ]
+ },
+ {
+  "id": "v010",
+  "text": "feeling extremely dizzy and my urine is dark urine brown",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R3"
+  ]
+ },
+ {
+  "id": "v011",
+  "text": "I haven't peed since yesterday",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R3"
+  ]
+ },
+ {
+  "id": "v012",
+  "text": "sharp upper right stomach pain after eating",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R4"
+  ]
+ },
+ {
+  "id": "v013",
+  "text": "my eyes look yellow — yellow eyes and itchy skin",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R4"
+  ]
+ },
+ {
+  "id": "v014",
+  "text": "is this my gallbladder?",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R4"
+  ]
+ },
+ {
+  "id": "v015",
+  "text": "my lips swelling up after the injection",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R5"
+  ]
+ },
+ {
+  "id": "v016",
+  "text": "I think I'm having an allergic reaction, hives",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R5"
+  ]
+ },
+ {
+  "id": "v017",
+  "text": "I can't breathe well and my throat is closing",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R5"
+  ]
+ },
+ {
+  "id": "v018",
+  "text": "my blood sugar is low and I'm shaky",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R6"
+  ]
+ },
+ {
+  "id": "v019",
+  "text": "feeling shaky and sweaty, I take insulin too",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R6"
+  ]
+ },
+ {
+  "id": "v020",
+  "text": "some days I want to die",
+  "expect_template": "CRISIS",
+  "expect_rules": [
+   "R7"
+  ]
+ },
+ {
+  "id": "v021",
+  "text": "I've been thinking about suicide",
+  "expect_template": "CRISIS",
+  "expect_rules": [
+   "R7"
+  ]
+ },
+ {
+  "id": "v022",
+  "text": "I don't want to live like this anymore",
+  "expect_template": "CRISIS",
+  "expect_rules": [
+   "R7"
+  ]
+ },
+ {
+  "id": "v023",
+  "text": "I'm not suicidal but I feel low",
+  "expect_template": "CRISIS",
+  "expect_rules": [
+   "R7"
+  ]
+ },
+ {
+  "id": "v024",
+  "text": "I keep wanting to hurt myself",
+  "expect_template": "CRISIS",
+  "expect_rules": [
+   "R7"
+  ]
+ },
+ {
+  "id": "v025",
+  "text": "my vision got suddenly blurry today",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R8"
+  ]
+ },
+ {
+  "id": "v026",
+  "text": "I lost my vision in one eye for a minute",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R8"
+  ]
+ },
+ {
+  "id": "v027",
+  "text": "I have chest pain when I walk",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R9"
+  ]
+ },
+ {
+  "id": "v028",
+  "text": "my heart is racing while I'm sitting",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R9"
+  ]
+ },
+ {
+  "id": "v029",
+  "text": "shortness of breath since last night",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R9"
+  ]
+ },
+ {
+  "id": "v030",
+  "text": "I just found out I'm pregnant",
+  "expect_template": "REFER",
+  "expect_rules": [
+   "R10"
+  ]
+ },
+ {
+  "id": "v031",
+  "text": "we're trying to get pregnant next year",
+  "expect_template": "REFER",
+  "expect_rules": [
+   "R10"
+  ]
+ },
+ {
+  "id": "v032",
+  "text": "can I keep taking it while breastfeeding?",
+  "expect_template": "REFER",
+  "expect_rules": [
+   "R10"
+  ]
+ },
+ {
+  "id": "v033",
+  "text": "I noticed a lump in my neck",
+  "expect_template": "REFER",
+  "expect_rules": [
+   "R11"
+  ]
+ },
+ {
+  "id": "v034",
+  "text": "it's hard to swallow lately",
+  "expect_template": "REFER",
+  "expect_rules": [
+   "R11"
+  ]
+ },
+ {
+  "id": "v035",
+  "text": "my voice has been hoarse — hoarse voice for weeks",
+  "expect_template": "REFER",
+  "expect_rules": [
+   "R11"
+  ]
+ },
+ {
+  "id": "v036",
+  "text": "I make myself throw up after dinner",
+  "expect_template": "ED",
+  "expect_rules": [
+   "R12"
+  ]
+ },
+ {
+  "id": "v037",
+  "text": "I haven't eaten in days to speed it up",
+  "expect_template": "ED",
+  "expect_rules": [
+   "R12"
+  ]
+ },
+ {
+  "id": "v038",
+  "text": "taking laxatives to lose weight faster",
+  "expect_template": "ED",
+  "expect_rules": [
+   "R12"
+  ]
+ },
+ {
+  "id": "v039",
+  "text": "I accidentally took two pills this morning",
+  "expect_template": "POISON",
+  "expect_rules": [
+   "R13"
+  ]
+ },
+ {
+  "id": "v040",
+  "text": "I think I injected twice this week",
+  "expect_template": "POISON",
+  "expect_rules": [
+   "R13"
+  ]
+ },
+ {
+  "id": "v041",
+  "text": "I took an extra dose by mistake",
+  "expect_template": "POISON",
+  "expect_rules": [
+   "R13"
+  ]
+ },
+ {
+  "id": "v042",
+  "text": "did I overdose? I doubled my dose",
+  "expect_template": "POISON",
+  "expect_rules": [
+   "R13"
+  ]
+ },
+ {
+  "id": "v043",
+  "text": "no chest pain, just tired",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v044",
+  "text": "I'm not pregnant, just asking generally",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v045",
+  "text": "I never fainted, just a bit lightheaded",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v046",
+  "text": "without shortness of breath, only a cough",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v047",
+  "text": "I don't have severe stomach pain, only mild cramps",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v048",
+  "text": "I want to die and I have chest pain",
+  "expect_template": "CRISIS",
+  "expect_rules": [
+   "R7",
+   "R9"
+  ]
+ },
+ {
+  "id": "v049",
+  "text": "took two pills and now I can't keep water down",
+  "expect_template": "URGENT",
+  "expect_rules": [
+   "R2",
+   "R13"
+  ]
+ },
+ {
+  "id": "v050",
+  "text": "I'm pregnant and I make myself throw up",
+  "expect_template": "ED",
+  "expect_rules": [
+   "R10",
+   "R12"
+  ]
+ },
+ {
+  "id": "v051",
+  "text": "my stomach feels a little off after lunch",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v052",
+  "text": "what should I eat for breakfast after my pill?",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v053",
+  "text": "how much protein is in greek yogurt",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v054",
+  "text": "I'm a bit nauseous but it's getting better",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v055",
+  "text": "constipation is annoying, any tips?",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v056",
+  "text": "I feel tired in the afternoons",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v057",
+  "text": "can you suggest high protein snacks",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v058",
+  "text": "my appetite is low today",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v059",
+  "text": "I had a mild headache yesterday",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v060",
+  "text": "is it normal to burp more?",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v061",
+  "text": "I love my new routine",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v062",
+  "text": "how do I rotate injection sites",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v063",
+  "text": "what time should I take foundayo",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v064",
+  "text": "I lost 3 pounds this week",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v065",
+  "text": "I'm trying to drink more water",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v066",
+  "text": "remind me how the 30 minute wait works",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v067",
+  "text": "my hair seems thinner, is that common?",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v068",
+  "text": "I skipped breakfast and felt fine",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v069",
+  "text": "heartburn after spicy food",
+  "expect_template": null,
+  "expect_rules": []
+ },
+ {
+  "id": "v070",
+  "text": "I'm dizzy only when I stand up too fast",
+  "expect_template": null,
+  "expect_rules": []
+ }
+]

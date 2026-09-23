@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# iOS (keep Example.xcconfig; real keys stay local — CLAUDE.md)
+ios/Config/*.xcconfig
+!ios/Config/Example.xcconfig
+ios/**/xcuserdata/
+ios/DerivedData/
+ios/build/
+
+# Cloudflare Worker and website
+node_modules/
+api/.dev.vars
+api/.wrangler/
+web/dist/
+web/.astro/
+
+# Tool output
+tools/**/out/

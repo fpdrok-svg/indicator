@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pillpath.app/schemas/plate-output-v1.json",
+  "title": "PlateAnalysis",
+  "description": "Structured output for meal-photo analysis (plate-v1). Keep this schema to features supported by structured outputs; the Worker enforces lengths and ranges after parsing.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["is_food", "items", "totals", "plate_score", "score_reason", "suggestion"],
+  "properties": {
+    "is_food": { "type": "boolean" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "portion", "protein_g", "fiber_g", "kcal", "confidence"],
+        "properties": {
+          "name": { "type": "string" },
+          "portion": { "type": "string" },
+          "protein_g": { "type": "number" },
+          "fiber_g": { "type": "number" },
+          "kcal": { "type": "number" },
+          "confidence": { "type": "number" }
+        }
+      }
+    },
+    "totals": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["protein_g", "fiber_g", "kcal"],
+      "properties": {
+        "protein_g": { "type": "number" },
+        "fiber_g": { "type": "number" },
+        "kcal": { "type": "number" }
+      }
+    },
+    "plate_score": { "type": "integer" },
+    "score_reason": { "type": "string" },
+    "suggestion": { "type": "string" }
+  }
+}

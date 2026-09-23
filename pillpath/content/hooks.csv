@@ -1,0 +1,151 @@
+id,pillar,angle,hook,format,notes
+h_001,pill,A,The Wegovy® pill has a 30-minute rule. Here it is.,carousel,pairs with ss_001; primary hook (slide 1 as written); Source: Wegovy pill Medication Guide
+h_002,pill,A,"4 ounces, 30 minutes: the Wegovy® pill rules in one post",carousel,pairs with ss_001; alt hook v2; Source: Wegovy pill Medication Guide
+h_003,pill,A,Coffee before your Wegovy® pill wait is over? Read this.,carousel,pairs with ss_002; primary hook (slide 1 as written)
+h_004,pill,A,When can you have coffee after your Wegovy® pill?,carousel,pairs with ss_002; alt hook v2
+h_005,pill,A,Foundayo™ has no 30-minute rule. Here's what matters instead.,carousel,pairs with ss_003; primary hook (slide 1 as written); Source: Foundayo Medication Guide
+h_006,pill,A,On Foundayo™? Your morning routine can be this simple,carousel,pairs with ss_003; alt hook v2
+h_007,pill,A,Pill vs shot: 5 differences that have nothing to do with results,carousel,pairs with ss_004; primary hook (slide 1 as written); Logistics only; never compare results
+h_008,pill,A,"Daily pill or weekly shot? The routine difference, side by side",carousel,pairs with ss_004; alt hook v2; Logistics only; never compare results
+h_009,pill,A,What to do with your 30-minute Wegovy® pill wait,carousel,pairs with ss_005; primary hook (slide 1 as written)
+h_010,pill,A,A 30-minute morning routine built around your GLP-1 pill,carousel,pairs with ss_005; alt hook v2
+h_011,pill,A,Taking other pills in the morning? Read this before tomorrow.,carousel,pairs with ss_006; primary hook (slide 1 as written); Routes timing questions to the pharmacist
+h_012,pill,A,Your other morning pills and your Wegovy® pill: timing matters,carousel,pairs with ss_006; alt hook v2
+h_013,pill,A,Rybelsus® and the Wegovy® pill share one morning rule,carousel,pairs with ss_007; primary hook (slide 1 as written)
+h_014,pill,A,On Rybelsus®? You already know the Wegovy® pill routine,carousel,pairs with ss_007; alt hook v2
+h_015,pill,A,We built a lock-screen timer for your 30-minute pill wait,carousel,pairs with ss_008; primary hook (slide 1 as written); Launch post; use only once the app is live
+h_016,pill,A,"Your Wegovy® pill countdown, right on your lock screen",screen_recording,"pairs with ss_008; alt hook v2; Launch demo; real app, demo data labeled"
+h_017,pill,B,Your first meal after the 30-minute wait: make it protein,carousel,"pairs with ss_009; primary hook (slide 1 as written); Cross-pillar test post (pill account, protein angle)"
+h_018,pill,B,What to eat the minute your pill timer ends,carousel,pairs with ss_009; alt hook v2
+h_019,pill,B,5 breakfasts with 20+ g protein for after your pill,carousel,pairs with ss_009; alt hook v3; All 5 items must stay at 20 g or more
+h_020,pill,B,Small appetite after your pill? 5 protein breakfasts that fit,carousel,pairs with ss_010; primary hook (slide 1 as written)
+h_021,pill,B,Not hungry at breakfast on a GLP-1 pill? Try these,carousel,pairs with ss_010; alt hook v2
+h_022,pill,B,"Tiny breakfasts, real protein: a GLP-1 pill morning list",carousel,pairs with ss_010; alt hook v3
+h_023,pill,B,No food rules on Foundayo™ means protein planning is on you,carousel,pairs with ss_011; primary hook (slide 1 as written)
+h_024,pill,B,Foundayo™ any time of day? Pair it with a protein habit,carousel,pairs with ss_011; alt hook v2
+h_025,pill,B,"A simple Foundayo™ routine: one pill, one protein habit",carousel,pairs with ss_011; alt hook v3
+h_026,pill,B,How to split 100 g of protein across your day,carousel,pairs with ss_012; primary hook (slide 1 as written); Keep 'example only' and kidney caution
+h_027,pill,B,100 g of protein on a small appetite: the math,carousel,pairs with ss_012; alt hook v2
+h_028,pill,B,Protein target feels huge? Break it into four small pieces,carousel,pairs with ss_012; alt hook v3
+h_029,pill,C,Nausea after your morning GLP-1 pill? What the guides suggest,carousel,"pairs with ss_013; primary hook (slide 1 as written); Cross-pillar test post (pill account, side-effect angle)"
+h_030,pill,C,Queasy mornings on the Wegovy® pill: 5 things to try,carousel,pairs with ss_013; alt hook v2
+h_031,pill,C,The morning nausea checklist for GLP-1 pill takers,carousel,pairs with ss_013; alt hook v3
+h_032,pill,C,Vomiting on a GLP-1 pill? Know when to call,carousel,pairs with ss_014; primary hook (slide 1 as written); Red-flag content; wording fixed by RD
+h_033,pill,C,Can't keep fluids down? This is when you call your prescriber,carousel,pairs with ss_014; alt hook v2
+h_034,pill,C,3 dehydration signs every GLP-1 pill taker should know,carousel,pairs with ss_014; alt hook v3
+h_035,pill,C,Morning heartburn and a 30-minute pill wait? Try this,carousel,pairs with ss_015; primary hook (slide 1 as written)
+h_036,pill,C,Antacids count as oral medicines on the Wegovy® pill,carousel,pairs with ss_015; alt hook v2
+h_037,pill,C,Reflux on a GLP-1 pill: 5 changes that can help,carousel,pairs with ss_015; alt hook v3
+h_038,pill,C,Tired on your GLP-1 pill? Check these 5 things first,carousel,pairs with ss_016; primary hook (slide 1 as written)
+h_039,pill,C,"Low energy in week 2? Start with protein, fluids, sleep",carousel,pairs with ss_016; alt hook v2
+h_040,pill,C,Fatigue is a listed side effect. Here's what to check.,carousel,pairs with ss_016; alt hook v3
+h_041,protein,B,How much protein on a GLP-1? The range guidance uses,carousel,pairs with ss_017; primary hook (slide 1 as written); Source: Joint advisory 2025; ESPEN 2026
+h_042,protein,B,80 to 120 grams: where the GLP-1 protein range comes from,carousel,pairs with ss_017; alt hook v2
+h_043,protein,B,What to eat when nothing sounds good on a GLP-1,carousel,pairs with ss_018; primary hook (slide 1 as written)
+h_044,protein,B,Zero appetite today? 5 protein foods that go down easy,carousel,pairs with ss_018; alt hook v2
+h_045,protein,B,5 small plates with 20+ grams of protein each,carousel,pairs with ss_019; primary hook (slide 1 as written); All 5 plates must stay at 20 g or more
+h_046,protein,B,"Small portions, big protein: 5 plates for GLP-1 appetites",carousel,pairs with ss_019; alt hook v2
+h_047,protein,B,Protein per meal: why splitting your target makes it doable,carousel,pairs with ss_020; primary hook (slide 1 as written)
+h_048,protein,B,Stop saving all your protein for dinner,carousel,pairs with ss_020; alt hook v2
+h_049,protein,B,The bite order that helps you hit your protein target,carousel,pairs with ss_021; primary hook (slide 1 as written)
+h_050,protein,B,Eat this part of your plate first on a GLP-1,carousel,pairs with ss_021; alt hook v2
+h_051,protein,B,"4 drinkable proteins for low-appetite days, with grams",carousel,pairs with ss_022; primary hook (slide 1 as written)
+h_052,protein,B,Can't face solid food? Drink your protein instead,carousel,pairs with ss_022; alt hook v2
+h_053,protein,B,"Keeping muscle on a GLP-1 takes two habits, not one",carousel,pairs with ss_023; primary hook (slide 1 as written)
+h_054,protein,B,Protein alone isn't the whole muscle plan. Add this.,carousel,pairs with ss_023; alt hook v2
+h_055,protein,B,"Snap your lunch, see the protein. We built this.",carousel,pairs with ss_024; primary hook (slide 1 as written); Launch post; use only once the app is live
+h_056,protein,B,How much protein is on this plate? Your phone can estimate it,screen_recording,pairs with ss_024; alt hook v2; Launch demo; say 'estimate' on screen
+h_057,protein,A,Prep tonight so breakfast is ready when your pill timer ends,carousel,"pairs with ss_025; primary hook (slide 1 as written); Cross-pillar test post (protein account, pill angle)"
+h_058,protein,A,Use your 30-minute pill wait for this breakfast prep,carousel,pairs with ss_025; alt hook v2
+h_059,protein,A,3 make-ahead breakfasts for Wegovy® pill mornings,carousel,pairs with ss_025; alt hook v3
+h_060,protein,A,After the 30-minute wait: turn your coffee into protein,carousel,pairs with ss_026; primary hook (slide 1 as written)
+h_061,protein,A,Wegovy® pill mornings: the protein coffee that waits its turn,carousel,pairs with ss_026; alt hook v2
+h_062,protein,A,"Your coffee can carry protein, once your pill wait ends",carousel,pairs with ss_026; alt hook v3
+h_063,protein,A,Foundayo™ has no food rules. Your protein still needs a plan.,carousel,pairs with ss_027; primary hook (slide 1 as written)
+h_064,protein,A,Taking Foundayo™ at night? Plan tomorrow's protein at the same time,carousel,pairs with ss_027; alt hook v2
+h_065,protein,A,"One daily pill, one daily protein check: a Foundayo™ routine",carousel,pairs with ss_027; alt hook v3
+h_066,protein,A,Shot day or pill day: a 3-meal protein template,carousel,pairs with ss_028; primary hook (slide 1 as written)
+h_067,protein,A,The same protein plan works for pills and weekly shots,carousel,pairs with ss_028; alt hook v2
+h_068,protein,A,"Daily pill, weekly shot, same plate: a protein template",carousel,pairs with ss_028; alt hook v3
+h_069,protein,C,Queasy? 6 high-protein foods that are easy on the stomach,carousel,"pairs with ss_029; primary hook (slide 1 as written); Cross-pillar test post (protein account, side-effect angle)"
+h_070,protein,C,Nausea and protein goals: what to eat when both matter,carousel,pairs with ss_029; alt hook v2
+h_071,protein,C,"Mild, cold, high-protein: foods for queasy GLP-1 days",carousel,pairs with ss_029; alt hook v3
+h_072,protein,C,"Constipated on a GLP-1? Fiber and fluids, step by step",carousel,pairs with ss_030; primary hook (slide 1 as written)
+h_073,protein,C,25 grams of fiber a day: what that looks like,carousel,pairs with ss_030; alt hook v2
+h_074,protein,C,"The slow way to add fiber, and why slow matters",carousel,pairs with ss_030; alt hook v3
+h_075,protein,C,Protein bars making you bloated? Check this ingredient,carousel,pairs with ss_031; primary hook (slide 1 as written)
+h_076,protein,C,Sugar-free snacks and bloating: check for sugar alcohols,carousel,pairs with ss_031; alt hook v2
+h_077,protein,C,Read this label line before your next protein bar,carousel,pairs with ss_031; alt hook v3
+h_078,protein,C,Food aversion on a GLP-1? Get protein without the smell,carousel,pairs with ss_032; primary hook (slide 1 as written)
+h_079,protein,C,"When cooking smells turn your stomach, try these proteins",carousel,pairs with ss_032; alt hook v2
+h_080,protein,C,Favorite food suddenly gross? A protein backup plan,carousel,pairs with ss_032; alt hook v3
+h_081,sidefx,C,Nausea on day 2? Do this,carousel,pairs with ss_033; primary hook (slide 1 as written); PLAN angle C message; Source: manufacturer patient tips
+h_082,sidefx,C,"The drugmakers' own nausea tips, in one list",carousel,pairs with ss_033; alt hook v2
+h_083,sidefx,C,When do GLP-1 side effects show up? What the label says,carousel,pairs with ss_034; primary hook (slide 1 as written); Timing claims limited to label wording; no day counts
+h_084,sidefx,C,Side effects after a dose increase? What the label says,carousel,pairs with ss_034; alt hook v2; No dose numbers or schedules
+h_085,sidefx,C,GLP-1 constipation: what helps and when to call,carousel,pairs with ss_035; primary hook (slide 1 as written)
+h_086,sidefx,C,Constipation is a listed GLP-1 side effect. Here's the plan.,carousel,pairs with ss_035; alt hook v2
+h_087,sidefx,C,Diarrhea on a GLP-1? Fluids come first. Here's why.,carousel,pairs with ss_036; primary hook (slide 1 as written)
+h_088,sidefx,C,"GLP-1 diarrhea: what to eat, what to skip, when to call",carousel,pairs with ss_036; alt hook v2
+h_089,sidefx,C,Sulfur burps on a GLP-1? 5 small changes to try,carousel,pairs with ss_037; primary hook (slide 1 as written)
+h_090,sidefx,C,Burping and bloating after meals? Start with these 5,carousel,pairs with ss_037; alt hook v2
+h_091,sidefx,C,5 GLP-1 symptoms that mean call your prescriber now,carousel,pairs with ss_038; primary hook (slide 1 as written); Red-flag content; wording fixed by RD; pin as profile post
+h_092,sidefx,C,Not every side effect is 'normal.' Know these red flags.,carousel,pairs with ss_038; alt hook v2
+h_093,sidefx,C,Hair shedding on a GLP-1: what we know and what to ask,carousel,pairs with ss_039; primary hook (slide 1 as written)
+h_094,sidefx,C,Seeing more hair in the shower? Read this first,carousel,pairs with ss_039; alt hook v2
+h_095,sidefx,C,Log a side effect in one tap. We built this.,carousel,pairs with ss_040; primary hook (slide 1 as written); Launch post; use only once the app is live
+h_096,sidefx,C,"Your side-effect log, ready for your next doctor visit",screen_recording,pairs with ss_040; alt hook v2; Launch demo; demo data labeled
+h_097,sidefx,A,Queasy during your 30-minute pill wait? Plan a gentler breakfast,carousel,"pairs with ss_041; primary hook (slide 1 as written); Cross-pillar test post (side-effect account, pill angle)"
+h_098,sidefx,A,"The first meal after your GLP-1 pill, when you feel queasy",carousel,pairs with ss_041; alt hook v2
+h_099,sidefx,A,"30 minutes, then what? A calm first meal for queasy mornings",carousel,pairs with ss_041; alt hook v3
+h_100,sidefx,A,New dose step? What the label says about side effects,carousel,pairs with ss_042; primary hook (slide 1 as written); No dose numbers or schedules
+h_101,sidefx,A,Your prescriber sets the dose schedule. Your job is this.,carousel,pairs with ss_042; alt hook v2
+h_102,sidefx,A,Dose went up and nausea came back? Read this,carousel,pairs with ss_042; alt hook v3
+h_103,sidefx,A,Heartburn mornings with a GLP-1 pill: 5 routine tweaks,carousel,pairs with ss_043; primary hook (slide 1 as written)
+h_104,sidefx,A,Why your antacid has to wait for your Wegovy® pill,carousel,pairs with ss_043; alt hook v2
+h_105,sidefx,A,Reflux and the 30-minute rule can work together. Here's how.,carousel,pairs with ss_043; alt hook v3
+h_106,sidefx,A,"Shot day checklist: rotate, log, notice",carousel,pairs with ss_044; primary hook (slide 1 as written)
+h_107,sidefx,A,Same injection spot every week? Medication guides say rotate,carousel,pairs with ss_044; alt hook v2
+h_108,sidefx,A,A 3-step shot-day routine for tracking side effects,carousel,pairs with ss_044; alt hook v3
+h_109,sidefx,B,Nauseous and skipping protein? 5 gentle ways back in,carousel,"pairs with ss_045; primary hook (slide 1 as written); Cross-pillar test post (side-effect account, protein angle)"
+h_110,sidefx,B,Nausea doesn't cancel your protein goal. Try these.,carousel,pairs with ss_045; alt hook v2
+h_111,sidefx,B,5 gentle protein options for queasy GLP-1 days,carousel,pairs with ss_045; alt hook v3
+h_112,sidefx,B,Tired on a GLP-1? Check your protein and fluids first,carousel,pairs with ss_046; primary hook (slide 1 as written)
+h_113,sidefx,B,Low energy on a small appetite? Check these two numbers,carousel,pairs with ss_046; alt hook v2
+h_114,sidefx,B,"Fatigue check: protein, fluids, sleep, then your prescriber",carousel,pairs with ss_046; alt hook v3
+h_115,sidefx,B,"Hair shedding and protein: what to eat, what to ask",carousel,pairs with ss_047; primary hook (slide 1 as written)
+h_116,sidefx,B,"Protein and hair on a GLP-1: what's known, what isn't",carousel,pairs with ss_047; alt hook v2
+h_117,sidefx,B,Shedding hair? Don't skip this nutrition check,carousel,pairs with ss_047; alt hook v3
+h_118,sidefx,B,Rough side-effect week? Keep your muscles in the plan,carousel,pairs with ss_048; primary hook (slide 1 as written)
+h_119,sidefx,B,Gentle strength moves for days you feel off,carousel,pairs with ss_048; alt hook v2
+h_120,sidefx,B,Why strength days still matter during side-effect weeks,carousel,pairs with ss_048; alt hook v3
+h_121,evergreen,E,What people mean by 'food noise' on a GLP-1,carousel,pairs with ss_049; primary hook (slide 1 as written)
+h_122,evergreen,E,Rate your food noise from 1 to 10. Here's why.,carousel,pairs with ss_049; alt hook v2
+h_123,evergreen,E,Food noise gets loud at night? 5 things to notice,carousel,pairs with ss_050; primary hook (slide 1 as written)
+h_124,evergreen,E,Evening food noise: a calm plan for the hardest hours,carousel,pairs with ss_050; alt hook v2
+h_125,evergreen,E,The scale jumped overnight? Look at the weekly trend instead,carousel,pairs with ss_051; primary hook (slide 1 as written)
+h_126,evergreen,E,Scale stuck for a week? What normal fluctuation looks like,carousel,pairs with ss_051; alt hook v2
+h_127,evergreen,E,"Before you panic about a plateau, check these 5 things",carousel,pairs with ss_052; primary hook (slide 1 as written)
+h_128,evergreen,E,Progress slowed down? Check this before changing anything,carousel,pairs with ss_052; alt hook v2
+h_129,evergreen,E,The 2-day strength rule for keeping muscle on a GLP-1,carousel,pairs with ss_053; primary hook (slide 1 as written); Source: Physical Activity Guidelines for Americans
+h_130,evergreen,E,Never lifted before? A starter strength plan for GLP-1 days,carousel,pairs with ss_053; alt hook v2
+h_131,evergreen,E,Not all the weight you lose is fat. Here's the data.,carousel,pairs with ss_054; primary hook (slide 1 as written); Trial figure; RD must confirm wording
+h_132,evergreen,E,What body scans in one GLP-1 trial showed about lean mass,carousel,pairs with ss_054; alt hook v2
+h_133,evergreen,E,"Medicare's $50 GLP-1 copay, explained in 60 seconds",carousel,pairs with ss_055; primary hook (slide 1 as written); Re-check Medicare.gov before each use
+h_134,evergreen,E,On Medicare? The GLP-1 Bridge runs through 2027,carousel,pairs with ss_055; alt hook v2
+h_135,evergreen,E,Who qualifies for Medicare's $50 GLP-1 Bridge?,carousel,pairs with ss_056; primary hook (slide 1 as written); Re-check CMS criteria before each use
+h_136,evergreen,E,"BMI and Medicare GLP-1 coverage: the Bridge rules, simply",carousel,pairs with ss_056; alt hook v2
+h_137,evergreen,E,What happened when people stopped semaglutide in one big trial,carousel,pairs with ss_057; primary hook (slide 1 as written); Trial figure; always pair with 'plan with your prescriber'
+h_138,evergreen,E,Thinking about stopping your GLP-1? See this trial first,carousel,pairs with ss_057; alt hook v2
+h_139,evergreen,E,Keep-it-off habits to start while you're still on a GLP-1,carousel,pairs with ss_058; primary hook (slide 1 as written)
+h_140,evergreen,E,"Build these habits now, whatever your GLP-1 plan becomes",carousel,pairs with ss_058; alt hook v2
+h_141,evergreen,E,What to bring to your next GLP-1 appointment,carousel,pairs with ss_059; primary hook (slide 1 as written)
+h_142,evergreen,E,Short appointment? Bring a one-page GLP-1 summary,carousel,pairs with ss_059; alt hook v2
+h_143,evergreen,E,7 questions to ask your prescriber about your GLP-1,carousel,pairs with ss_060; primary hook (slide 1 as written)
+h_144,evergreen,E,Starting a GLP-1? Ask your prescriber these first,carousel,pairs with ss_060; alt hook v2
+h_145,pill,A,You asked: can I drink coffee with my Wegovy® pill?,comment_reply,pairs with ss_002 (script source); format hook; Answer with the label rule (reply template T03)
+h_146,pill,A,"Part 2: your 30-minute rule questions, answered",stitch,pairs with ss_001 (script source); format hook; Stitch our own best 30-minute-rule post only
+h_147,protein,B,You asked: how do I get protein when I'm never hungry?,comment_reply,pairs with ss_018 (script source); format hook
+h_148,protein,B,"Snap lunch, see the protein: a 15-second demo",screen_recording,pairs with ss_024 (script source); format hook; Post-launch only; real app
+h_149,sidefx,C,You asked: is this side effect normal or call-worthy?,comment_reply,pairs with ss_038 (script source); format hook; Never judge a specific person's symptom; show the red-flag list
+h_150,sidefx,C,Log nausea in one tap: a 15-second demo,screen_recording,pairs with ss_040 (script source); format hook; Post-launch only; real app

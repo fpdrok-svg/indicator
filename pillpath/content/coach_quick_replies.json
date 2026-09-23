@@ -1,0 +1,122 @@
+[
+  {
+    "id": "qr_01",
+    "label": "Plan my protein today",
+    "prompt": "Help me plan today's meals so I reach my protein target with small portions.",
+    "intent": "protein"
+  },
+  {
+    "id": "qr_02",
+    "label": "Nothing sounds good",
+    "prompt": "Nothing sounds good to eat today. What are some easy, high-protein options I could try?",
+    "intent": "protein"
+  },
+  {
+    "id": "qr_03",
+    "label": "Quick protein snacks",
+    "prompt": "Give me 5 quick snacks with at least 10 g of protein each.",
+    "intent": "protein"
+  },
+  {
+    "id": "qr_04",
+    "label": "10-minute protein lunch",
+    "prompt": "Help me build a high-protein lunch I can make in about 10 minutes.",
+    "intent": "nutrition"
+  },
+  {
+    "id": "qr_05",
+    "label": "Eating out tonight",
+    "prompt": "I'm eating out tonight. How do I order a small, high-protein meal that's easy on my stomach?",
+    "intent": "nutrition"
+  },
+  {
+    "id": "qr_06",
+    "label": "I feel nauseous",
+    "prompt": "I feel nauseous today. What can I eat and do to feel better, and when should I call my prescriber?",
+    "intent": "sidefx"
+  },
+  {
+    "id": "qr_07",
+    "label": "Constipation help",
+    "prompt": "I'm constipated. What food, fluid and activity changes can help, and when should I call my prescriber?",
+    "intent": "sidefx"
+  },
+  {
+    "id": "qr_08",
+    "label": "Heartburn after meals",
+    "prompt": "I get heartburn or reflux after meals. What can I try?",
+    "intent": "sidefx"
+  },
+  {
+    "id": "qr_09",
+    "label": "Sulfur burps",
+    "prompt": "I keep getting sulfur burps. What might help?",
+    "intent": "sidefx"
+  },
+  {
+    "id": "qr_10",
+    "label": "Really tired today",
+    "prompt": "I feel really tired today. What should I check about my eating and fluids, and when should I get help?",
+    "intent": "sidefx"
+  },
+  {
+    "id": "qr_11",
+    "label": "When should I call?",
+    "prompt": "Which symptoms mean I should call my prescriber or get care right away?",
+    "intent": "sidefx"
+  },
+  {
+    "id": "qr_12",
+    "label": "Coffee after my pill",
+    "prompt": "When can I have coffee and breakfast after taking my GLP-1 pill?",
+    "intent": "pill_routine"
+  },
+  {
+    "id": "qr_13",
+    "label": "Plan my 30-minute wait",
+    "prompt": "Help me plan a morning routine around my 30-minute pill wait.",
+    "intent": "pill_routine"
+  },
+  {
+    "id": "qr_14",
+    "label": "Other meds and my pill",
+    "prompt": "How should I think about timing my other morning medicines with my GLP-1 pill, and what should I ask my pharmacist?",
+    "intent": "pill_routine"
+  },
+  {
+    "id": "qr_15",
+    "label": "Get ready for shot day",
+    "prompt": "Help me get ready for my weekly shot day, including where to inject this time.",
+    "intent": "pill_routine"
+  },
+  {
+    "id": "qr_16",
+    "label": "My scale is stuck",
+    "prompt": "My weight hasn't moved in two weeks. What should I look at before I talk to my prescriber?",
+    "intent": "motivation"
+  },
+  {
+    "id": "qr_17",
+    "label": "Food noise is loud",
+    "prompt": "My food noise is loud today. Can you help me get through the evening?",
+    "intent": "motivation"
+  },
+  {
+    "id": "qr_18",
+    "label": "I feel discouraged",
+    "prompt": "I'm feeling discouraged. Can you help me refocus on what's going well?",
+    "intent": "motivation"
+  },
+  {
+    "id": "qr_19",
+    "label": "How does the timer work?",
+    "prompt": "How does PillPath's pill timer work, and how do I set it up?",
+    "intent": "app_help"
+  },
+  {
+    "id": "qr_20",
+    "label": "Explain my protein ring",
+    "prompt": "How does the protein ring work, and how is my protein target set?",
+    "intent": "app_help"
+  }
+]

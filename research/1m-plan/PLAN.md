@@ -2,6 +2,14 @@
 
 *Research completed 22 September 2026. The plan starts on 23 September 2026 and runs to 22 September 2027.*
 
+> **For execution, use [`pillpath/`](../../pillpath/HANDOFF.md) (23 Sep 2026).** This document is the strategy and research record. The build spec, launch plan and financial model live in `pillpath/`, and [`pillpath/docs/00-decisions.md`](../../pillpath/docs/00-decisions.md) wins wherever the two differ. The main changes since this plan:
+> - **Stack:** a native Swift/SwiftUI iPhone app (Xcode available) instead of Expo; iPhone only at launch; no Supabase or Superwall.
+> - **Model:** rebuilt with calendar months (M1 = October 2026, launch Tue 20 Oct), Apple's real fiscal payout calendar, the creator program's pay terms and cash-safety rules. Base: **$1,532,281** in 12 months, passing $1M in **July 2027** ([`pillpath/docs/15`](../../pillpath/docs/15-financial-model.md)).
+> - **Platform policy:** TikTok's For You feed doesn't recommend GLP-1 weight-loss content, and its Branded Content Policy (31 Aug 2026) bars paid weight-loss and prescription-drug promotion. Paid creators start on Instagram, Facebook and YouTube; marketing never sells weight loss; angle B is now "Keep your muscle on a GLP-1" ([`pillpath/docs/11`](../../pillpath/docs/11-launch-plan.md) §7).
+> - **Privacy:** consent comes before any health question, analytics are opt-in, and AI features have their own consent. The server stores no AI conversations except opt-in feedback transcripts (no ID, 90 days), which replaces §9's "log AI answers".
+> - **Clinic Edition:** build only after $50k of trailing-30-day revenue or 5 written pilot requests; pilots from Mon 4 Jan 2027, paid from February ([`pillpath/docs/14`](../../pillpath/docs/14-clinic-edition.md) §10).
+> - **Claude Code on a budget:** Claude Pro at launch; Max plans switch on only as revenue triggers them.
+
 This plan comes from ten parallel research passes plus targeted checks:
 - real cases that went from $0 to $1M with no audience;
 - consumer-app economics;
@@ -309,15 +317,15 @@ The disclosed low-intent apps earn about **$0.40–0.67 of monthly revenue per 1
 - **Acquisition:**
   - Creator-driven installs cost **$0.625** (2 installs per 1,000 views at $1.25 per 1,000 views).
   - Paid-ad installs cost **$2.00**, and you buy them only while payback is under 60 days.
-- **AI per active payer: about $0.40 a month**, assuming Claude's mid-size (Sonnet-tier) model at about two photos a day.
+- **AI per active payer: about $0.40 a month**, assuming Claude's mid-size model tier at about two photos a day.
 
 **AI cost per meal photo** (about 1,600 image tokens + 500 prompt tokens in, 300 out):
 
 | Model | Cost per photo | Cost per heavy user per month (60 photos) |
 |---|---|---|
-| Claude, smallest tier (Haiku, $1/$5 per million tokens) | ~$0.0036 | $0.22 |
-| Claude, mid tier (Sonnet, $2/$10) | ~$0.0072 | $0.43 |
-| Claude, largest tier (Opus, $5/$25) | ~$0.018 | $1.08 |
+| Claude, smallest tier ($1/$5 per million tokens) | ~$0.0036 | $0.22 |
+| Claude, mid tier ($2/$10) | ~$0.0072 | $0.43 |
+| Claude, largest tier ($5/$25) | ~$0.018 | $1.08 |
 
 Test all three on 50 real meal photos and choose the cheapest one that meets your accuracy bar. That choice is yours.
 

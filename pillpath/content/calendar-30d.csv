@@ -1,0 +1,271 @@
+date,day,account,slot,time_et,slideshow_id,format,angle_test,notes
+2026-09-29,2,pill,AM,07:30,ss_001,carousel,A,Angle test (A); v1 of ss_001; hook h_001; as written; CTA-W1; first check the pinned 'Who we are' post is live (playbook 2.6)
+2026-09-29,2,pill,MID,12:15,ss_009,carousel,B,Angle test (B); v1 of ss_009; hook h_017; as written; CTA-W1
+2026-09-29,2,pill,PM,19:30,ss_013,carousel,C,Angle test (C); v1 of ss_013; hook h_029; as written; CTA-W1
+2026-09-29,2,protein,AM,07:30,ss_017,carousel,B,Angle test (B); v1 of ss_017; hook h_041; as written; CTA-W1; first check the pinned 'Who we are' post is live (playbook 2.6)
+2026-09-29,2,protein,MID,12:15,ss_029,carousel,C,Angle test (C); v1 of ss_029; hook h_069; as written; CTA-W1
+2026-09-29,2,protein,PM,19:30,ss_025,carousel,A,Angle test (A); v1 of ss_025; hook h_057; as written; CTA-W1
+2026-09-29,2,sidefx,AM,07:30,ss_033,carousel,C,Angle test (C); v1 of ss_033; hook h_081; as written; CTA-W1; first check the pinned 'Who we are' post is live (playbook 2.6)
+2026-09-29,2,sidefx,MID,12:15,ss_041,carousel,A,Angle test (A); v1 of ss_041; hook h_097; as written; CTA-W1
+2026-09-29,2,sidefx,PM,19:30,ss_045,carousel,B,Angle test (B); v1 of ss_045; hook h_109; as written; CTA-W1
+2026-09-30,3,pill,AM,07:30,ss_010,carousel,B,Angle test (B); v1 of ss_010; hook h_020; as written; CTA-W1
+2026-09-30,3,pill,MID,12:15,ss_014,carousel,C,Angle test (C); v1 of ss_014; hook h_032; as written; CTA-W1
+2026-09-30,3,pill,PM,19:30,ss_002,carousel,A,Angle test (A); v1 of ss_002; hook h_003; as written; CTA-W1
+2026-09-30,3,protein,AM,07:30,ss_030,carousel,C,Angle test (C); v1 of ss_030; hook h_072; as written; CTA-W1
+2026-09-30,3,protein,MID,12:15,ss_026,carousel,A,Angle test (A); v1 of ss_026; hook h_060; as written; CTA-W1
+2026-09-30,3,protein,PM,19:30,ss_018,carousel,B,Angle test (B); v1 of ss_018; hook h_043; as written; CTA-W1
+2026-09-30,3,sidefx,AM,07:30,ss_042,carousel,A,Angle test (A); v1 of ss_042; hook h_100; as written; CTA-W1
+2026-09-30,3,sidefx,MID,12:15,ss_046,carousel,B,Angle test (B); v1 of ss_046; hook h_112; as written; CTA-W1
+2026-09-30,3,sidefx,PM,19:30,ss_034,carousel,C,Angle test (C); v1 of ss_034; hook h_083; as written; CTA-W1
+2026-10-01,4,pill,AM,07:30,ss_015,carousel,C,Angle test (C); v1 of ss_015; hook h_035; as written; CTA-W1
+2026-10-01,4,pill,MID,12:15,ss_003,carousel,A,Angle test (A); v1 of ss_003; hook h_005; as written; CTA-W1
+2026-10-01,4,pill,PM,19:30,ss_011,carousel,B,Angle test (B); v1 of ss_011; hook h_023; as written; CTA-W1
+2026-10-01,4,protein,AM,07:30,ss_027,carousel,A,Angle test (A); v1 of ss_027; hook h_063; as written; CTA-W1
+2026-10-01,4,protein,MID,12:15,ss_019,carousel,B,Angle test (B); v1 of ss_019; hook h_045; as written; CTA-W1
+2026-10-01,4,protein,PM,19:30,ss_031,carousel,C,Angle test (C); v1 of ss_031; hook h_075; as written; CTA-W1
+2026-10-01,4,sidefx,AM,07:30,ss_047,carousel,B,Angle test (B); v1 of ss_047; hook h_115; as written; CTA-W1
+2026-10-01,4,sidefx,MID,12:15,ss_035,carousel,C,Angle test (C); v1 of ss_035; hook h_085; as written; CTA-W1
+2026-10-01,4,sidefx,PM,19:30,ss_043,carousel,A,Angle test (A); v1 of ss_043; hook h_103; as written; CTA-W1
+2026-10-02,5,pill,AM,07:30,ss_004,carousel,A,Angle test (A); v1 of ss_004; hook h_007; as written; CTA-W1
+2026-10-02,5,pill,MID,12:15,ss_012,carousel,B,Angle test (B); v1 of ss_012; hook h_026; as written; CTA-W1
+2026-10-02,5,pill,PM,19:30,ss_016,carousel,C,Angle test (C); v1 of ss_016; hook h_038; as written; CTA-W1
+2026-10-02,5,protein,AM,07:30,ss_020,carousel,B,Angle test (B); v1 of ss_020; hook h_047; as written; CTA-W1
+2026-10-02,5,protein,MID,12:15,ss_032,carousel,C,Angle test (C); v1 of ss_032; hook h_078; as written; CTA-W1
+2026-10-02,5,protein,PM,19:30,ss_028,carousel,A,Angle test (A); v1 of ss_028; hook h_066; as written; CTA-W1
+2026-10-02,5,sidefx,AM,07:30,ss_036,carousel,C,Angle test (C); v1 of ss_036; hook h_087; as written; CTA-W1
+2026-10-02,5,sidefx,MID,12:15,ss_044,carousel,A,Angle test (A); v1 of ss_044; hook h_106; as written; CTA-W1
+2026-10-02,5,sidefx,PM,19:30,ss_048,carousel,B,Angle test (B); v1 of ss_048; hook h_118; as written; CTA-W1
+2026-10-03,6,pill,AM,07:30,ss_009,carousel,B,Angle test (B); v2 of ss_009; hook h_018; alt hook + new cover color; CTA-W1
+2026-10-03,6,pill,MID,12:15,ss_013,carousel,C,Angle test (C); v2 of ss_013; hook h_030; alt hook + new cover color; CTA-W1
+2026-10-03,6,pill,PM,19:30,ss_005,carousel,A,Angle test (A); v1 of ss_005; hook h_009; as written; CTA-W1
+2026-10-03,6,protein,AM,07:30,ss_029,carousel,C,Angle test (C); v2 of ss_029; hook h_070; alt hook + new cover color; CTA-W1
+2026-10-03,6,protein,MID,12:15,ss_025,carousel,A,Angle test (A); v2 of ss_025; hook h_058; alt hook + new cover color; CTA-W1
+2026-10-03,6,protein,PM,19:30,ss_021,carousel,B,Angle test (B); v1 of ss_021; hook h_049; as written; CTA-W1
+2026-10-03,6,sidefx,AM,07:30,ss_041,carousel,A,Angle test (A); v2 of ss_041; hook h_098; alt hook + new cover color; CTA-W1
+2026-10-03,6,sidefx,MID,12:15,ss_045,carousel,B,Angle test (B); v2 of ss_045; hook h_110; alt hook + new cover color; CTA-W1
+2026-10-03,6,sidefx,PM,19:30,ss_037,carousel,C,Angle test (C); v1 of ss_037; hook h_089; as written; CTA-W1
+2026-10-04,7,pill,AM,07:30,ss_014,carousel,C,Angle test (C); v2 of ss_014; hook h_033; alt hook + new cover color; CTA-W1
+2026-10-04,7,pill,MID,12:15,ss_006,carousel,A,Angle test (A); v1 of ss_006; hook h_011; as written; CTA-W1
+2026-10-04,7,pill,PM,19:30,ss_010,carousel,B,Angle test (B); v2 of ss_010; hook h_021; alt hook + new cover color; CTA-W1
+2026-10-04,7,protein,AM,07:30,ss_026,carousel,A,Angle test (A); v2 of ss_026; hook h_061; alt hook + new cover color; CTA-W1
+2026-10-04,7,protein,MID,12:15,ss_022,carousel,B,Angle test (B); v1 of ss_022; hook h_051; as written; CTA-W1
+2026-10-04,7,protein,PM,19:30,ss_030,carousel,C,Angle test (C); v2 of ss_030; hook h_073; alt hook + new cover color; CTA-W1
+2026-10-04,7,sidefx,AM,07:30,ss_046,carousel,B,Angle test (B); v2 of ss_046; hook h_113; alt hook + new cover color; CTA-W1
+2026-10-04,7,sidefx,MID,12:15,ss_038,carousel,C,Angle test (C); v1 of ss_038; hook h_091; as written; CTA-W1
+2026-10-04,7,sidefx,PM,19:30,ss_042,carousel,A,Angle test (A); v2 of ss_042; hook h_101; alt hook + new cover color; CTA-W1
+2026-10-05,8,pill,AM,07:30,ss_007,carousel,A,Angle test (A); v1 of ss_007; hook h_013; as written; CTA-W1
+2026-10-05,8,pill,MID,12:15,ss_011,carousel,B,Angle test (B); v2 of ss_011; hook h_024; alt hook + new cover color; CTA-W1
+2026-10-05,8,pill,PM,19:30,ss_015,carousel,C,Angle test (C); v2 of ss_015; hook h_036; alt hook + new cover color; CTA-W1
+2026-10-05,8,protein,AM,07:30,ss_023,carousel,B,Angle test (B); v1 of ss_023; hook h_053; as written; CTA-W1
+2026-10-05,8,protein,MID,12:15,ss_031,carousel,C,Angle test (C); v2 of ss_031; hook h_076; alt hook + new cover color; CTA-W1
+2026-10-05,8,protein,PM,19:30,ss_027,carousel,A,Angle test (A); v2 of ss_027; hook h_064; alt hook + new cover color; CTA-W1
+2026-10-05,8,sidefx,AM,07:30,ss_039,carousel,C,Angle test (C); v1 of ss_039; hook h_093; as written; CTA-W1
+2026-10-05,8,sidefx,MID,12:15,ss_043,carousel,A,Angle test (A); v2 of ss_043; hook h_104; alt hook + new cover color; CTA-W1
+2026-10-05,8,sidefx,PM,19:30,ss_047,carousel,B,Angle test (B); v2 of ss_047; hook h_116; alt hook + new cover color; CTA-W1
+2026-10-06,9,pill,AM,07:30,ss_012,carousel,B,Angle test (B); v2 of ss_012; hook h_027; alt hook + new cover color; CTA-W1
+2026-10-06,9,pill,MID,12:15,ss_016,carousel,C,Angle test (C); v2 of ss_016; hook h_039; alt hook + new cover color; CTA-W1
+2026-10-06,9,pill,PM,19:30,ss_001,carousel,A,Angle test (A); v2 of ss_001; hook h_002; alt hook + new cover color; CTA-W1
+2026-10-06,9,protein,AM,07:30,ss_032,carousel,C,Angle test (C); v2 of ss_032; hook h_079; alt hook + new cover color; CTA-W1
+2026-10-06,9,protein,MID,12:15,ss_028,carousel,A,Angle test (A); v2 of ss_028; hook h_067; alt hook + new cover color; CTA-W1
+2026-10-06,9,protein,PM,19:30,ss_017,carousel,B,Angle test (B); v2 of ss_017; hook h_042; alt hook + new cover color; CTA-W1
+2026-10-06,9,sidefx,AM,07:30,ss_044,carousel,A,Angle test (A); v2 of ss_044; hook h_107; alt hook + new cover color; CTA-W1
+2026-10-06,9,sidefx,MID,12:15,ss_048,carousel,B,Angle test (B); v2 of ss_048; hook h_119; alt hook + new cover color; CTA-W1
+2026-10-06,9,sidefx,PM,19:30,ss_033,carousel,C,Angle test (C); v2 of ss_033; hook h_082; alt hook + new cover color; CTA-W1
+2026-10-07,10,pill,AM,07:30,ss_013,carousel,C,Angle test (C); v3 of ss_013; hook h_031; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-07,10,pill,MID,12:15,ss_002,carousel,A,Angle test (A); v2 of ss_002; hook h_004; alt hook + new cover color; CTA-W1
+2026-10-07,10,pill,PM,19:30,ss_009,carousel,B,Angle test (B); v3 of ss_009; hook h_019; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-07,10,protein,AM,07:30,ss_025,carousel,A,Angle test (A); v3 of ss_025; hook h_059; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-07,10,protein,MID,12:15,ss_018,carousel,B,Angle test (B); v2 of ss_018; hook h_044; alt hook + new cover color; CTA-W1
+2026-10-07,10,protein,PM,19:30,ss_029,carousel,C,Angle test (C); v3 of ss_029; hook h_071; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-07,10,sidefx,AM,07:30,ss_045,carousel,B,Angle test (B); v3 of ss_045; hook h_111; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-07,10,sidefx,MID,12:15,ss_034,carousel,C,Angle test (C); v2 of ss_034; hook h_084; alt hook + new cover color; CTA-W1
+2026-10-07,10,sidefx,PM,19:30,ss_041,carousel,A,Angle test (A); v3 of ss_041; hook h_099; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-08,11,pill,AM,07:30,ss_003,carousel,A,Angle test (A); v2 of ss_003; hook h_006; alt hook + new cover color; CTA-W1
+2026-10-08,11,pill,MID,12:15,ss_010,carousel,B,Angle test (B); v3 of ss_010; hook h_022; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-08,11,pill,PM,19:30,ss_014,carousel,C,Angle test (C); v3 of ss_014; hook h_034; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-08,11,protein,AM,07:30,ss_019,carousel,B,Angle test (B); v2 of ss_019; hook h_046; alt hook + new cover color; CTA-W1
+2026-10-08,11,protein,MID,12:15,ss_030,carousel,C,Angle test (C); v3 of ss_030; hook h_074; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-08,11,protein,PM,19:30,ss_026,carousel,A,Angle test (A); v3 of ss_026; hook h_062; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-08,11,sidefx,AM,07:30,ss_035,carousel,C,Angle test (C); v2 of ss_035; hook h_086; alt hook + new cover color; CTA-W1
+2026-10-08,11,sidefx,MID,12:15,ss_042,carousel,A,Angle test (A); v3 of ss_042; hook h_102; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-08,11,sidefx,PM,19:30,ss_046,carousel,B,Angle test (B); v3 of ss_046; hook h_114; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-09,12,pill,AM,07:30,ss_011,carousel,B,Angle test (B); v3 of ss_011; hook h_025; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-09,12,pill,MID,12:15,ss_015,carousel,C,Angle test (C); v3 of ss_015; hook h_037; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-09,12,pill,PM,19:30,ss_004,carousel,A,Angle test (A); v2 of ss_004; hook h_008; alt hook + new cover color; CTA-W1
+2026-10-09,12,protein,AM,07:30,ss_031,carousel,C,Angle test (C); v3 of ss_031; hook h_077; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-09,12,protein,MID,12:15,ss_027,carousel,A,Angle test (A); v3 of ss_027; hook h_065; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-09,12,protein,PM,19:30,ss_020,carousel,B,Angle test (B); v2 of ss_020; hook h_048; alt hook + new cover color; CTA-W1
+2026-10-09,12,sidefx,AM,07:30,ss_043,carousel,A,Angle test (A); v3 of ss_043; hook h_105; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-09,12,sidefx,MID,12:15,ss_047,carousel,B,Angle test (B); v3 of ss_047; hook h_117; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-09,12,sidefx,PM,19:30,ss_036,carousel,C,Angle test (C); v2 of ss_036; hook h_088; alt hook + new cover color; CTA-W1
+2026-10-10,13,pill,AM,07:30,ss_016,carousel,C,Angle test (C); v3 of ss_016; hook h_040; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-10,13,pill,MID,12:15,ss_005,carousel,A,Angle test (A); v2 of ss_005; hook h_010; alt hook + new cover color; CTA-W1
+2026-10-10,13,pill,PM,19:30,ss_012,carousel,B,Angle test (B); v3 of ss_012; hook h_028; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-10,13,protein,AM,07:30,ss_028,carousel,A,Angle test (A); v3 of ss_028; hook h_068; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-10,13,protein,MID,12:15,ss_021,carousel,B,Angle test (B); v2 of ss_021; hook h_050; alt hook + new cover color; CTA-W1
+2026-10-10,13,protein,PM,19:30,ss_032,carousel,C,Angle test (C); v3 of ss_032; hook h_080; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-10,13,sidefx,AM,07:30,ss_048,carousel,B,Angle test (B); v3 of ss_048; hook h_120; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-10,13,sidefx,MID,12:15,ss_037,carousel,C,Angle test (C); v2 of ss_037; hook h_090; alt hook + new cover color; CTA-W1
+2026-10-10,13,sidefx,PM,19:30,ss_044,carousel,A,Angle test (A); v3 of ss_044; hook h_108; alt hook + swap slides 3 and 4 + new sound; CTA-W1
+2026-10-11,14,pill,AM,07:30,ss_006,carousel,A,Angle test (A); v2 of ss_006; hook h_012; alt hook + new cover color; CTA-W2; TestFlight beta day
+2026-10-11,14,pill,MID,12:15,ss_009,carousel,B,Angle test (B); v4 of ss_009; hook h_017; best hook so far + new cover design; CTA-W2
+2026-10-11,14,pill,PM,19:30,ss_013,carousel,C,Angle test (C); v4 of ss_013; hook h_029; best hook so far + new cover design; CTA-W2
+2026-10-11,14,protein,AM,07:30,ss_022,carousel,B,Angle test (B); v2 of ss_022; hook h_052; alt hook + new cover color; CTA-W2; TestFlight beta day
+2026-10-11,14,protein,MID,12:15,ss_029,carousel,C,Angle test (C); v4 of ss_029; hook h_069; best hook so far + new cover design; CTA-W2
+2026-10-11,14,protein,PM,19:30,ss_025,carousel,A,Angle test (A); v4 of ss_025; hook h_057; best hook so far + new cover design; CTA-W2
+2026-10-11,14,sidefx,AM,07:30,ss_038,carousel,C,Angle test (C); v2 of ss_038; hook h_092; alt hook + new cover color; CTA-W2; TestFlight beta day
+2026-10-11,14,sidefx,MID,12:15,ss_041,carousel,A,Angle test (A); v4 of ss_041; hook h_097; best hook so far + new cover design; CTA-W2
+2026-10-11,14,sidefx,PM,19:30,ss_045,carousel,B,Angle test (B); v4 of ss_045; hook h_109; best hook so far + new cover design; CTA-W2; at 21:00 ET decide the angle winner from Days 2-11 (72-hour views) (playbook 5.6)
+2026-10-12,15,pill,AM,07:30,ss_003,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v3); if B won use ss_010; if C won use ss_014; next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2; first biased day: resolve Day 15-31 WINNER rows from the Day 14 decision"
+2026-10-12,15,pill,MID,12:15,ss_055,carousel,E,Evergreen; v1 of ss_055; hook h_133; as written; CTA-W2
+2026-10-12,15,pill,PM,19:30,ss_007,carousel,native,"NATIVE slot (A); v2 of ss_007; next untried hook; counts as a second WINNER post if angle A won, otherwise keeps angle A learning; CTA-W2"
+2026-10-12,15,protein,AM,07:30,ss_026,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v4); if B won use ss_019; if C won use ss_030; next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2; first biased day: resolve Day 15-31 WINNER rows from the Day 14 decision"
+2026-10-12,15,protein,MID,12:15,ss_053,carousel,E,Evergreen; v1 of ss_053; hook h_129; as written; CTA-W2
+2026-10-12,15,protein,PM,19:30,ss_023,carousel,native,"NATIVE slot (B); v2 of ss_023; next untried hook; counts as a second WINNER post if angle B won, otherwise keeps angle B learning; CTA-W2"
+2026-10-12,15,sidefx,AM,07:30,ss_042,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v4); if B won use ss_046; if C won use ss_035; next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2; first biased day: resolve Day 15-31 WINNER rows from the Day 14 decision"
+2026-10-12,15,sidefx,MID,12:15,ss_049,carousel,E,Evergreen; v1 of ss_049; hook h_121; as written; CTA-W2
+2026-10-12,15,sidefx,PM,19:30,ss_039,carousel,native,"NATIVE slot (C); v2 of ss_039; next untried hook; counts as a second WINNER post if angle C won, otherwise keeps angle C learning; CTA-W2"
+2026-10-13,16,pill,AM,07:30,ss_004,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v3); if B won use ss_011; if C won use ss_015; next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2"
+2026-10-13,16,pill,MID,12:15,ss_005,screen_recording,none,"Record the free web pill timer, not the app; script from ss_005 slides 2-4; CTA-W2"
+2026-10-13,16,pill,PM,19:30,ss_001,carousel,native,"NATIVE slot (A); v3 of ss_001; next untried hook; counts as a second WINNER post if angle A won, otherwise keeps angle A learning; CTA-W2"
+2026-10-13,16,protein,AM,07:30,ss_027,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v4); if B won use ss_020; if C won use ss_031; next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2"
+2026-10-13,16,protein,MID,12:15,ss_012,screen_recording,none,"Record the free web protein calculator, not the app: enter height and weight, show the range and the per-meal hint; script from ss_012 slides 2-6 (example split, keep 'example only' and the kidney caution); CTA-W2"
+2026-10-13,16,protein,PM,19:30,ss_017,carousel,native,"NATIVE slot (B); v3 of ss_017; next untried hook; counts as a second WINNER post if angle B won, otherwise keeps angle B learning; CTA-W2"
+2026-10-13,16,sidefx,AM,07:30,ss_043,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v4); if B won use ss_047; if C won use ss_036; next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2"
+2026-10-13,16,sidefx,MID,12:15,ss_034,screen_recording,none,"Record the free web side-effect timeline, not the app; script from ss_034 slides 2-4; CTA-W2"
+2026-10-13,16,sidefx,PM,19:30,ss_033,carousel,native,"NATIVE slot (C); v3 of ss_033; next untried hook; counts as a second WINNER post if angle C won, otherwise keeps angle C learning; CTA-W2"
+2026-10-14,17,pill,AM,07:30,ss_005,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v3); if B won use ss_012; if C won use ss_016; next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2"
+2026-10-14,17,pill,MID,12:15,ss_006,comment_reply,none,"Reply to a real question that ss_006 answers; if the top real question is about something else, answer that instead; never invent a comment; CTA-W2"
+2026-10-14,17,pill,PM,19:30,ss_002,carousel,native,"NATIVE slot (A); v3 of ss_002; next untried hook; counts as a second WINNER post if angle A won, otherwise keeps angle A learning; CTA-W2"
+2026-10-14,17,protein,AM,07:30,ss_028,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v4); if B won use ss_021; if C won use ss_032; next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2"
+2026-10-14,17,protein,MID,12:15,ss_022,comment_reply,none,"Reply to a real question that ss_022 answers; if the top real question is about something else, answer that instead; never invent a comment; CTA-W2"
+2026-10-14,17,protein,PM,19:30,ss_018,carousel,native,"NATIVE slot (B); v3 of ss_018; next untried hook; counts as a second WINNER post if angle B won, otherwise keeps angle B learning; CTA-W2"
+2026-10-14,17,sidefx,AM,07:30,ss_044,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v4); if B won use ss_048; if C won use ss_037; next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2"
+2026-10-14,17,sidefx,MID,12:15,ss_038,comment_reply,none,"Reply to a real question that ss_038 answers (format hook h_149); if the top real question is about something else, answer that instead; never invent a comment; CTA-W2"
+2026-10-14,17,sidefx,PM,19:30,ss_034,carousel,native,"NATIVE slot (C); v3 of ss_034; next untried hook; counts as a second WINNER post if angle C won, otherwise keeps angle C learning; CTA-W2"
+2026-10-15,18,pill,AM,07:30,ss_006,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v3); if B won use ss_009 (v5: prefer a new outline); if C won use ss_013 (v5: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2"
+2026-10-15,18,pill,MID,12:15,ss_056,carousel,E,Evergreen; v1 of ss_056; hook h_135; as written; CTA-W2
+2026-10-15,18,pill,PM,19:30,ss_003,carousel,native,"NATIVE slot (A); v4 of ss_003; next untried hook; counts as a second WINNER post if angle A won, otherwise keeps angle A learning; CTA-W2"
+2026-10-15,18,protein,AM,07:30,ss_025,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v5); if B won use ss_022; if C won use ss_029 (v5: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2; default is v5: prefer a new A-angle outline"
+2026-10-15,18,protein,MID,12:15,ss_054,carousel,E,Evergreen; v1 of ss_054; hook h_131; as written; CTA-W2
+2026-10-15,18,protein,PM,19:30,ss_019,carousel,native,"NATIVE slot (B); v3 of ss_019; next untried hook; counts as a second WINNER post if angle B won, otherwise keeps angle B learning; CTA-W2"
+2026-10-15,18,sidefx,AM,07:30,ss_041,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v5); if B won use ss_045 (v5: prefer a new outline); if C won use ss_038; next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2; default is v5: prefer a new A-angle outline"
+2026-10-15,18,sidefx,MID,12:15,ss_051,carousel,E,Evergreen; v1 of ss_051; hook h_125; as written; CTA-W2
+2026-10-15,18,sidefx,PM,19:30,ss_035,carousel,native,"NATIVE slot (C); v3 of ss_035; next untried hook; counts as a second WINNER post if angle C won, otherwise keeps angle C learning; CTA-W2"
+2026-10-16,19,pill,AM,07:30,ss_007,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v3); if B won use ss_010 (v5: prefer a new outline); if C won use ss_014 (v5: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2"
+2026-10-16,19,pill,MID,12:15,ss_001,stitch,none,Stitch our OWN best post of ss_001 from this account (format hook h_146); add a Part 2; CTA-W2
+2026-10-16,19,pill,PM,19:30,ss_004,carousel,native,"NATIVE slot (A); v4 of ss_004; next untried hook; counts as a second WINNER post if angle A won, otherwise keeps angle A learning; CTA-W2"
+2026-10-16,19,protein,AM,07:30,ss_026,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v5); if B won use ss_023; if C won use ss_030 (v5: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2; default is v5: prefer a new A-angle outline"
+2026-10-16,19,protein,MID,12:15,ss_017,stitch,none,Stitch our OWN best post of ss_017 from this account; add a Part 2; CTA-W2
+2026-10-16,19,protein,PM,19:30,ss_020,carousel,native,"NATIVE slot (B); v3 of ss_020; next untried hook; counts as a second WINNER post if angle B won, otherwise keeps angle B learning; CTA-W2"
+2026-10-16,19,sidefx,AM,07:30,ss_042,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v5); if B won use ss_046 (v5: prefer a new outline); if C won use ss_039; next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2; default is v5: prefer a new A-angle outline"
+2026-10-16,19,sidefx,MID,12:15,ss_033,stitch,none,Stitch our OWN best post of ss_033 from this account; add a Part 2; CTA-W2
+2026-10-16,19,sidefx,PM,19:30,ss_036,carousel,native,"NATIVE slot (C); v3 of ss_036; next untried hook; counts as a second WINNER post if angle C won, otherwise keeps angle C learning; CTA-W2"
+2026-10-17,20,pill,AM,07:30,ss_001,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v4); if B won use ss_011 (v5: prefer a new outline); if C won use ss_015 (v5: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2"
+2026-10-17,20,pill,MID,12:15,ss_060,carousel,E,Evergreen; v1 of ss_060; hook h_143; as written; CTA-W2
+2026-10-17,20,pill,PM,19:30,ss_005,carousel,native,"NATIVE slot (A); v4 of ss_005; next untried hook; counts as a second WINNER post if angle A won, otherwise keeps angle A learning; CTA-W2"
+2026-10-17,20,protein,AM,07:30,ss_027,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v5); if B won use ss_017; if C won use ss_031 (v5: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2; default is v5: prefer a new A-angle outline"
+2026-10-17,20,protein,MID,12:15,ss_058,carousel,E,Evergreen; v1 of ss_058; hook h_139; as written; CTA-W2
+2026-10-17,20,protein,PM,19:30,ss_021,carousel,native,"NATIVE slot (B); v3 of ss_021; next untried hook; counts as a second WINNER post if angle B won, otherwise keeps angle B learning; CTA-W2"
+2026-10-17,20,sidefx,AM,07:30,ss_043,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v5); if B won use ss_047 (v5: prefer a new outline); if C won use ss_033; next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2; default is v5: prefer a new A-angle outline"
+2026-10-17,20,sidefx,MID,12:15,ss_050,carousel,E,Evergreen; v1 of ss_050; hook h_123; as written; CTA-W2
+2026-10-17,20,sidefx,PM,19:30,ss_037,carousel,native,"NATIVE slot (C); v3 of ss_037; next untried hook; counts as a second WINNER post if angle C won, otherwise keeps angle C learning; CTA-W2"
+2026-10-18,21,pill,AM,07:30,ss_002,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v4); if B won use ss_012 (v5: prefer a new outline); if C won use ss_016 (v5: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2"
+2026-10-18,21,pill,MID,12:15,ss_003,comment_reply,none,"Reply to a real question that ss_003 answers; if the top real question is about something else, answer that instead; never invent a comment; Gate 1 review today (playbook 11.5); CTA-W2"
+2026-10-18,21,pill,PM,19:30,ss_006,carousel,native,"NATIVE slot (A); v4 of ss_006; next untried hook; counts as a second WINNER post if angle A won, otherwise keeps angle A learning; CTA-W2"
+2026-10-18,21,protein,AM,07:30,ss_028,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v5); if B won use ss_018; if C won use ss_032 (v5: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2; default is v5: prefer a new A-angle outline"
+2026-10-18,21,protein,MID,12:15,ss_020,comment_reply,none,"Reply to a real question that ss_020 answers; if the top real question is about something else, answer that instead; never invent a comment; Gate 1 review today (playbook 11.5); CTA-W2"
+2026-10-18,21,protein,PM,19:30,ss_022,carousel,native,"NATIVE slot (B); v3 of ss_022; next untried hook; counts as a second WINNER post if angle B won, otherwise keeps angle B learning; CTA-W2"
+2026-10-18,21,sidefx,AM,07:30,ss_044,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v5); if B won use ss_048 (v5: prefer a new outline); if C won use ss_034; next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2; default is v5: prefer a new A-angle outline"
+2026-10-18,21,sidefx,MID,12:15,ss_036,comment_reply,none,"Reply to a real question that ss_036 answers; if the top real question is about something else, answer that instead; never invent a comment; Gate 1 review today (playbook 11.5); CTA-W2"
+2026-10-18,21,sidefx,PM,19:30,ss_038,carousel,native,"NATIVE slot (C); v3 of ss_038; next untried hook; counts as a second WINNER post if angle C won, otherwise keeps angle C learning; CTA-W2"
+2026-10-19,22,pill,AM,07:30,ss_003,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v5); if B won use ss_009 (v6: prefer a new outline); if C won use ss_013 (v6: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2; default is v5: prefer a new A-angle outline"
+2026-10-19,22,pill,MID,12:15,ss_008,screen_recording,none,Beta preview of the TestFlight build; label 'Beta preview' and 'Demo data' on screen; hook h_016; CTA-W2
+2026-10-19,22,pill,PM,19:30,ss_007,carousel,native,"NATIVE slot (A); v4 of ss_007; next untried hook; counts as a second WINNER post if angle A won, otherwise keeps angle A learning; CTA-W2; if the app is approved and release is set for tomorrow, final-slide teaser 'PillPath opens tomorrow'"
+2026-10-19,22,protein,AM,07:30,ss_025,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v6); if B won use ss_019 (v5: prefer a new outline); if C won use ss_029 (v6: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2; default is v6: prefer a new A-angle outline"
+2026-10-19,22,protein,MID,12:15,ss_024,screen_recording,none,Beta preview of the TestFlight build; label 'Beta preview' and 'Demo data' on screen; hook h_056; CTA-W2
+2026-10-19,22,protein,PM,19:30,ss_023,carousel,native,"NATIVE slot (B); v3 of ss_023; next untried hook; counts as a second WINNER post if angle B won, otherwise keeps angle B learning; CTA-W2; if the app is approved and release is set for tomorrow, final-slide teaser 'PillPath opens tomorrow'"
+2026-10-19,22,sidefx,AM,07:30,ss_041,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v6); if B won use ss_045 (v6: prefer a new outline); if C won use ss_035 (v5: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-W2; default is v6: prefer a new A-angle outline"
+2026-10-19,22,sidefx,MID,12:15,ss_040,screen_recording,none,Beta preview of the TestFlight build; label 'Beta preview' and 'Demo data' on screen; hook h_096; CTA-W2
+2026-10-19,22,sidefx,PM,19:30,ss_039,carousel,native,"NATIVE slot (C); v3 of ss_039; next untried hook; counts as a second WINNER post if angle C won, otherwise keeps angle C learning; CTA-W2; if the app is approved and release is set for tomorrow, final-slide teaser 'PillPath opens tomorrow'"
+2026-10-20,23,pill,AM,07:30,ss_008,carousel,launch,"LAUNCH post, v1 of ss_008; hook h_015; CTA-A; post only after the App Store link works (check 07:00 ET), else keep the pre-launch rotation and move launch rows to the live day"
+2026-10-20,23,pill,MID,12:15,ss_008,screen_recording,launch,LAUNCH demo in the live app; hook h_016; demo data labeled; CTA-A
+2026-10-20,23,pill,PM,19:30,ss_001,carousel,native,"NATIVE slot (A); v5 of ss_001; next untried hook; counts as a second WINNER post if angle A won, otherwise keeps angle A learning; CTA-A; v5+: prefer a new outline; launch day: add 'We're live' to the final slide"
+2026-10-20,23,protein,AM,07:30,ss_024,carousel,launch,"LAUNCH post, v1 of ss_024; hook h_055; CTA-A; post only after the App Store link works (check 07:00 ET), else keep the pre-launch rotation and move launch rows to the live day"
+2026-10-20,23,protein,MID,12:15,ss_024,screen_recording,launch,LAUNCH demo in the live app; hook h_148; demo data labeled; CTA-A
+2026-10-20,23,protein,PM,19:30,ss_017,carousel,native,"NATIVE slot (B); v4 of ss_017; next untried hook; counts as a second WINNER post if angle B won, otherwise keeps angle B learning; CTA-A; launch day: add 'We're live' to the final slide"
+2026-10-20,23,sidefx,AM,07:30,ss_040,carousel,launch,"LAUNCH post, v1 of ss_040; hook h_095; CTA-A; post only after the App Store link works (check 07:00 ET), else keep the pre-launch rotation and move launch rows to the live day"
+2026-10-20,23,sidefx,MID,12:15,ss_040,screen_recording,launch,LAUNCH demo in the live app; hook h_150; demo data labeled; CTA-A
+2026-10-20,23,sidefx,PM,19:30,ss_033,carousel,native,"NATIVE slot (C); v4 of ss_033; next untried hook; counts as a second WINNER post if angle C won, otherwise keeps angle C learning; CTA-A; launch day: add 'We're live' to the final slide"
+2026-10-21,24,pill,AM,07:30,ss_004,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v5); if B won use ss_010 (v6: prefer a new outline); if C won use ss_014 (v6: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v5: prefer a new A-angle outline"
+2026-10-21,24,pill,MID,12:15,ss_003,screen_recording,launch,App demo 2: Foundayo same-time reminder and shot-day reminders; script from ss_003 slides 2-4; demo data labeled; CTA-A
+2026-10-21,24,pill,PM,19:30,ss_002,carousel,native,"NATIVE slot (A); v5 of ss_002; next untried hook; counts as a second WINNER post if angle A won, otherwise keeps angle A learning; CTA-A; v5+: prefer a new outline"
+2026-10-21,24,protein,AM,07:30,ss_026,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v6); if B won use ss_020 (v5: prefer a new outline); if C won use ss_030 (v6: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v6: prefer a new A-angle outline"
+2026-10-21,24,protein,MID,12:15,ss_017,screen_recording,launch,App demo 2: per-meal protein hint and protein ring; script from ss_017 slides 2-4; demo data labeled; CTA-A
+2026-10-21,24,protein,PM,19:30,ss_018,carousel,native,"NATIVE slot (B); v4 of ss_018; next untried hook; counts as a second WINNER post if angle B won, otherwise keeps angle B learning; CTA-A"
+2026-10-21,24,sidefx,AM,07:30,ss_042,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v6); if B won use ss_046 (v6: prefer a new outline); if C won use ss_036 (v5: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v6: prefer a new A-angle outline"
+2026-10-21,24,sidefx,MID,12:15,ss_038,screen_recording,launch,App demo 2: the red-flag message screen; script from ss_038 slides 2-4; demo data labeled; CTA-A
+2026-10-21,24,sidefx,PM,19:30,ss_034,carousel,native,"NATIVE slot (C); v4 of ss_034; next untried hook; counts as a second WINNER post if angle C won, otherwise keeps angle C learning; CTA-A"
+2026-10-22,25,pill,AM,07:30,ss_005,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v5); if B won use ss_011 (v6: prefer a new outline); if C won use ss_015 (v6: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v5: prefer a new A-angle outline"
+2026-10-22,25,pill,MID,12:15,ss_008,comment_reply,launch,Answer a real 'Is it free?' comment with reply template T06 (prices and trial terms exactly as in the app); else the top real app question; CTA-A
+2026-10-22,25,pill,PM,19:30,ss_003,carousel,native,"NATIVE slot (A); v6 of ss_003; next untried hook; counts as a second WINNER post if angle A won, otherwise keeps angle A learning; CTA-A; v5+: prefer a new outline"
+2026-10-22,25,protein,AM,07:30,ss_027,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v6); if B won use ss_021 (v5: prefer a new outline); if C won use ss_031 (v6: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v6: prefer a new A-angle outline"
+2026-10-22,25,protein,MID,12:15,ss_024,comment_reply,launch,Answer a real 'Is it free?' comment with reply template T06 (prices and trial terms exactly as in the app); else the top real app question; CTA-A
+2026-10-22,25,protein,PM,19:30,ss_019,carousel,native,"NATIVE slot (B); v4 of ss_019; next untried hook; counts as a second WINNER post if angle B won, otherwise keeps angle B learning; CTA-A"
+2026-10-22,25,sidefx,AM,07:30,ss_043,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v6); if B won use ss_047 (v6: prefer a new outline); if C won use ss_037 (v5: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v6: prefer a new A-angle outline"
+2026-10-22,25,sidefx,MID,12:15,ss_040,comment_reply,launch,Answer a real 'Is it free?' comment with reply template T06 (prices and trial terms exactly as in the app); else the top real app question; CTA-A
+2026-10-22,25,sidefx,PM,19:30,ss_035,carousel,native,"NATIVE slot (C); v4 of ss_035; next untried hook; counts as a second WINNER post if angle C won, otherwise keeps angle C learning; CTA-A"
+2026-10-23,26,pill,AM,07:30,ss_006,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v5); if B won use ss_012 (v6: prefer a new outline); if C won use ss_016 (v6: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v5: prefer a new A-angle outline"
+2026-10-23,26,pill,MID,12:15,ss_059,screen_recording,launch,App demo 3: the doctor-ready PDF; script from ss_059 slides 2-4; demo data labeled; CTA-A
+2026-10-23,26,pill,PM,19:30,ss_004,carousel,native,"NATIVE slot (A); v6 of ss_004; next untried hook; counts as a second WINNER post if angle A won, otherwise keeps angle A learning; CTA-A; v5+: prefer a new outline"
+2026-10-23,26,protein,AM,07:30,ss_028,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v6); if B won use ss_022 (v5: prefer a new outline); if C won use ss_032 (v6: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v6: prefer a new A-angle outline"
+2026-10-23,26,protein,MID,12:15,ss_018,screen_recording,launch,App demo 3: Snap your plate on a low-appetite day; script from ss_018 slides 2-4; demo data labeled; CTA-A
+2026-10-23,26,protein,PM,19:30,ss_020,carousel,native,"NATIVE slot (B); v4 of ss_020; next untried hook; counts as a second WINNER post if angle B won, otherwise keeps angle B learning; CTA-A"
+2026-10-23,26,sidefx,AM,07:30,ss_044,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v6); if B won use ss_048 (v6: prefer a new outline); if C won use ss_038 (v5: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v6: prefer a new A-angle outline"
+2026-10-23,26,sidefx,MID,12:15,ss_040,screen_recording,launch,App demo 3: from one-tap log to the doctor-ready PDF; script from ss_040 slides 2-6; hook h_096; demo data labeled; CTA-A
+2026-10-23,26,sidefx,PM,19:30,ss_036,carousel,native,"NATIVE slot (C); v4 of ss_036; next untried hook; counts as a second WINNER post if angle C won, otherwise keeps angle C learning; CTA-A"
+2026-10-24,27,pill,AM,07:30,ss_007,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v5); if B won use ss_009 (v7: prefer a new outline); if C won use ss_013 (v7: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v5: prefer a new A-angle outline"
+2026-10-24,27,pill,MID,12:15,ss_059,carousel,E,Evergreen; v1 of ss_059; hook h_141; as written; CTA-A
+2026-10-24,27,pill,PM,19:30,ss_005,carousel,native,"NATIVE slot (A); v6 of ss_005; next untried hook; counts as a second WINNER post if angle A won, otherwise keeps angle A learning; CTA-A; v5+: prefer a new outline"
+2026-10-24,27,protein,AM,07:30,ss_025,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v7); if B won use ss_023 (v5: prefer a new outline); if C won use ss_029 (v7: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v7: prefer a new A-angle outline"
+2026-10-24,27,protein,MID,12:15,ss_057,carousel,E,Evergreen; v1 of ss_057; hook h_137; as written; CTA-A
+2026-10-24,27,protein,PM,19:30,ss_021,carousel,native,"NATIVE slot (B); v4 of ss_021; next untried hook; counts as a second WINNER post if angle B won, otherwise keeps angle B learning; CTA-A"
+2026-10-24,27,sidefx,AM,07:30,ss_041,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v7); if B won use ss_045 (v7: prefer a new outline); if C won use ss_039 (v5: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v7: prefer a new A-angle outline"
+2026-10-24,27,sidefx,MID,12:15,ss_052,carousel,E,Evergreen; v1 of ss_052; hook h_127; as written; CTA-A
+2026-10-24,27,sidefx,PM,19:30,ss_037,carousel,native,"NATIVE slot (C); v4 of ss_037; next untried hook; counts as a second WINNER post if angle C won, otherwise keeps angle C learning; CTA-A"
+2026-10-25,28,pill,AM,07:30,ss_001,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v6); if B won use ss_010 (v7: prefer a new outline); if C won use ss_014 (v7: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v6: prefer a new A-angle outline"
+2026-10-25,28,pill,MID,12:15,ss_008,stitch,launch,Stitch our OWN launch post: 'Part 2: your questions' (real questions only); CTA-A
+2026-10-25,28,pill,PM,19:30,ss_006,carousel,native,"NATIVE slot (A); v6 of ss_006; next untried hook; counts as a second WINNER post if angle A won, otherwise keeps angle A learning; CTA-A; v5+: prefer a new outline"
+2026-10-25,28,protein,AM,07:30,ss_026,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v7); if B won use ss_017 (v6: prefer a new outline); if C won use ss_030 (v7: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v7: prefer a new A-angle outline"
+2026-10-25,28,protein,MID,12:15,ss_024,stitch,launch,Stitch our OWN launch post: 'Part 2: your questions' (real questions only); CTA-A
+2026-10-25,28,protein,PM,19:30,ss_022,carousel,native,"NATIVE slot (B); v4 of ss_022; next untried hook; counts as a second WINNER post if angle B won, otherwise keeps angle B learning; CTA-A"
+2026-10-25,28,sidefx,AM,07:30,ss_042,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v7); if B won use ss_046 (v7: prefer a new outline); if C won use ss_033 (v6: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v7: prefer a new A-angle outline"
+2026-10-25,28,sidefx,MID,12:15,ss_040,stitch,launch,Stitch our OWN launch post: 'Part 2: your questions' (real questions only); CTA-A
+2026-10-25,28,sidefx,PM,19:30,ss_038,carousel,native,"NATIVE slot (C); v4 of ss_038; next untried hook; counts as a second WINNER post if angle C won, otherwise keeps angle C learning; CTA-A"
+2026-10-26,29,pill,AM,07:30,ss_002,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v6); if B won use ss_011 (v7: prefer a new outline); if C won use ss_015 (v7: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v6: prefer a new A-angle outline"
+2026-10-26,29,pill,MID,12:15,ss_005,screen_recording,none,App demo 4: the 30-minute routine with the timer; script from ss_005 slides 2-4; demo data labeled; CTA-A
+2026-10-26,29,pill,PM,19:30,ss_007,carousel,native,"NATIVE slot (A); v6 of ss_007; next untried hook; counts as a second WINNER post if angle A won, otherwise keeps angle A learning; CTA-A; v5+: prefer a new outline"
+2026-10-26,29,protein,AM,07:30,ss_027,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v7); if B won use ss_018 (v6: prefer a new outline); if C won use ss_031 (v7: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v7: prefer a new A-angle outline"
+2026-10-26,29,protein,MID,12:15,ss_022,screen_recording,none,App demo 4: logging a shake toward the protein ring; script from ss_022 slides 2-4; demo data labeled; CTA-A
+2026-10-26,29,protein,PM,19:30,ss_023,carousel,native,"NATIVE slot (B); v4 of ss_023; next untried hook; counts as a second WINNER post if angle B won, otherwise keeps angle B learning; CTA-A"
+2026-10-26,29,sidefx,AM,07:30,ss_043,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v7); if B won use ss_047 (v7: prefer a new outline); if C won use ss_034 (v6: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v7: prefer a new A-angle outline"
+2026-10-26,29,sidefx,MID,12:15,ss_033,screen_recording,none,App demo 4: one-tap nausea log and matched tips; script from ss_033 slides 2-4; demo data labeled; CTA-A
+2026-10-26,29,sidefx,PM,19:30,ss_039,carousel,native,"NATIVE slot (C); v4 of ss_039; next untried hook; counts as a second WINNER post if angle C won, otherwise keeps angle C learning; CTA-A"
+2026-10-27,30,pill,AM,07:30,ss_003,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v7); if B won use ss_012 (v7: prefer a new outline); if C won use ss_016 (v7: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v7: prefer a new A-angle outline"
+2026-10-27,30,pill,MID,12:15,ss_055,carousel,E,Evergreen; v2 of ss_055; hook h_134; alt hook + new cover color; CTA-A
+2026-10-27,30,pill,PM,19:30,ss_001,carousel,native,"NATIVE slot (A); v7 of ss_001; next untried hook; counts as a second WINNER post if angle A won, otherwise keeps angle A learning; CTA-A; v5+: prefer a new outline"
+2026-10-27,30,protein,AM,07:30,ss_028,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v7); if B won use ss_019 (v7: prefer a new outline); if C won use ss_032 (v7: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v7: prefer a new A-angle outline"
+2026-10-27,30,protein,MID,12:15,ss_053,carousel,E,Evergreen; v2 of ss_053; hook h_130; alt hook + new cover color; CTA-A
+2026-10-27,30,protein,PM,19:30,ss_017,carousel,native,"NATIVE slot (B); v5 of ss_017; next untried hook; counts as a second WINNER post if angle B won, otherwise keeps angle B learning; CTA-A; v5+: prefer a new outline"
+2026-10-27,30,sidefx,AM,07:30,ss_044,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v7); if B won use ss_048 (v7: prefer a new outline); if C won use ss_035 (v7: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v7: prefer a new A-angle outline"
+2026-10-27,30,sidefx,MID,12:15,ss_049,carousel,E,Evergreen; v2 of ss_049; hook h_122; alt hook + new cover color; CTA-A
+2026-10-27,30,sidefx,PM,19:30,ss_033,carousel,native,"NATIVE slot (C); v5 of ss_033; next untried hook; counts as a second WINNER post if angle C won, otherwise keeps angle C learning; CTA-A; v5+: prefer a new outline"
+2026-10-28,31,pill,AM,07:30,ss_004,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v7); if B won use ss_009 (v8: prefer a new outline); if C won use ss_013 (v8: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v7: prefer a new A-angle outline"
+2026-10-28,31,pill,MID,12:15,ss_006,comment_reply,none,"Reply to a real question that ss_006 answers; if the top real question is about something else, answer that instead; never invent a comment; CTA-A"
+2026-10-28,31,pill,PM,19:30,ss_002,carousel,native,"NATIVE slot (A); v7 of ss_002; next untried hook; counts as a second WINNER post if angle A won, otherwise keeps angle A learning; CTA-A; v5+: prefer a new outline"
+2026-10-28,31,protein,AM,07:30,ss_025,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v8); if B won use ss_020 (v7: prefer a new outline); if C won use ss_029 (v8: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v8: prefer a new A-angle outline"
+2026-10-28,31,protein,MID,12:15,ss_017,comment_reply,none,"Reply to a real question that ss_017 answers; if the top real question is about something else, answer that instead; never invent a comment; CTA-A"
+2026-10-28,31,protein,PM,19:30,ss_018,carousel,native,"NATIVE slot (B); v5 of ss_018; next untried hook; counts as a second WINNER post if angle B won, otherwise keeps angle B learning; CTA-A; v5+: prefer a new outline"
+2026-10-28,31,sidefx,AM,07:30,ss_041,carousel,winner,"WINNER slot: post the winning angle; default assumes A won (shown, v8); if B won use ss_045 (v8: prefer a new outline); if C won use ss_036 (v7: prefer a new outline); next untried hook for that slideshow; clones of any 50k+ hook take this slot first (playbook 5.4); CTA-A; default is v8: prefer a new A-angle outline"
+2026-10-28,31,sidefx,MID,12:15,ss_035,comment_reply,none,"Reply to a real question that ss_035 answers; if the top real question is about something else, answer that instead; never invent a comment; CTA-A"
+2026-10-28,31,sidefx,PM,19:30,ss_034,carousel,native,"NATIVE slot (C); v5 of ss_034; next untried hook; counts as a second WINNER post if angle C won, otherwise keeps angle C learning; CTA-A; v5+: prefer a new outline"
