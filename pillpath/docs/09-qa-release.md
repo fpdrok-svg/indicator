@@ -40,9 +40,13 @@
 Simulator covers layout for the rest; physical devices are required for camera, HealthKit, Live Activity timing, notifications and StoreKit sandbox.
 
 **Regression script (each TestFlight build, ~45 min):**
-1. Fresh install → onboarding as Wegovy pill user → paywall variant A → sandbox trial purchase → Today.
+1. Fresh install → consent screen (2) appears before any health question → onboarding as Wegovy pill user.
+   - Screen 15 shows the real computed protein range, pill and eat times, and tips.
+   - Screen 16 shows the morning preview and "Your first 4 weeks", with no weight predictions.
+   - Paywall variant A: page 1 is personalized, page 2 shows "Due today: $0.00", and the annual card shows the billed price as the largest price.
+   - Sandbox trial purchase → the first-win step ("Set tomorrow's pill reminder") → Today with the "Getting started" card.
 2. Log pill → Live Activity + "eat now" at +30 min (use a 2-minute wait via Debug menu override for speed; verify the real 30 min once per release).
-3. Snap a meal (real food) → edit a portion → save → ring + Health updated.
+3. Snap a meal (real food) → the "Use AI features?" consent sheet appears on the first Analyze → Allow → edit a portion → save → ring + Health updated. (Repeat once with "Not now": manual entry opens and a proxy shows no upload.)
 4. Log side effect "Nausea — Severe" → URGENT card → "I understand" enabled after 2 s.
 5. Coach: quick reply → streamed reply; send "I took two pills this morning" → POISON card.
 6. Water +8 oz from the widget; protein widget updates.
@@ -51,7 +55,8 @@ Simulator covers layout for the rest; physical devices are required for camera, 
 9. Settings: discreet notifications on → fire all notifications → no medication words.
 10. Export (with photos) → inspect zip. Delete all → back at onboarding; confirm the RevenueCat customer record deletion request happened (staging logs).
 11. Reinstall → Restore purchases → Today.
-12. Airplane mode: logging works; AI features show offline states; no crash.
+12. Debug clock override to trial day 5: the `trial.ending` notification says the correct end date and price, and the "Your first week" recap card shows only real counts.
+13. Airplane mode: logging works; AI features show offline states; no crash.
 
 ## 5. Accessibility checklist (A29)
 - [ ] Every interactive element ≥ 44×44 pt and has an accessibility label; decorative images hidden.

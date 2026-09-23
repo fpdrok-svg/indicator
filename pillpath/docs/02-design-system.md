@@ -147,8 +147,11 @@ Info (`bg.subtle`), caution (`state.caution` 12% fill + icon), error. Single lin
 `state.dangerSoft` background, `exclamationmark.triangle.fill` in `state.danger`, title `.headline`, body `.body`, three stacked buttons (Call 911 = `DestructiveButton`, Call or text 988 = `SecondaryButton`, I understand = `TextButton`, enabled after 2 s).
 
 ### 5.12 Paywall parts
-- `PlanOptionCard`: 72 pt tall, radius 16, 1 pt `border.default`; selected → 2 pt `brand.primary` border + `brand.primarySoft` fill; left: plan name + price line; right: badge ("7 days free" on annual in `brand.primary` capsule, "Most flexible" on weekly none).
-- `TrialTimeline`: three rows with circular icons connected by a vertical line: "Today — Full access to everything", "Day 5 — We'll remind you before your trial ends", "Day 7 — You're charged {$49.99}/year unless you cancel". Icons: `lock.open.fill`, `bell.fill`, `creditcard.fill`.
+- `PlanOptionCard`: 72 pt tall (grows with Dynamic Type), radius 16, 1 pt `border.default`; selected → 2 pt `brand.primary` border + `brand.primarySoft` fill.
+  - Left: the plan name, then the **billed price as the largest price text** (`.title3` semibold), then the secondary line in `.footnote` `text.secondary` ("7 days free · just {$4.17}/month").
+  - Right: on annual only, a badge in a `brand.primary` capsule: "Best value · Save {68}%" (05 §3).
+- `TrialTimeline`: three rows with circular icons connected by a vertical line: "Today — Full access to everything", "Day 5 — We'll remind you that your trial ends in 2 days", "Day 7 — {$49.99}/year starts on {date}. Cancel anytime before then." Icons: `lock.open.fill`, `bell.fill`, `creditcard.fill`. Below it: "Due today: $0.00" in `.headline`.
+- `CreatorLine`: a `Card` row with `person.crop.circle.badge.checkmark`, "{Name} sent you: use code {CODE} for 14 days free", and a chevron. Shown only when `attr_creator` is set.
 - `BenefitRow`: SF Symbol in a 36 pt `brand.primarySoft` circle + one line.
 
 ### 5.13 Charts (Swift Charts)
@@ -159,6 +162,24 @@ Info (`bg.subtle`), caution (`state.caution` 12% fill + icon), error. Single lin
 
 ### 5.14 Empty states and toasts
 Empty: centred SF Symbol (48 pt, `text.tertiary`), one line, one action. Toast: bottom capsule, `bg.surfaceRaised`, auto-dismiss 2.5 s.
+
+### 5.15 `BuildLine` (onboarding screen 15)
+One row per computed item: a label in `.body` ("Setting your protein range…"), then the computed value in `.body` semibold `text.primary` ("95–125 g a day"), then a check that animates in with `state.success` when the value appears. Rows appear about 1 s apart. With Reduce Motion, all rows show at once. VoiceOver reads each finished row once.
+
+### 5.16 `MorningPreview` (onboarding screen 16)
+- A rendered mock of the Lock Screen: the time, a `PillTimerLiveActivity` card built from the real view code with sample state, and a notification banner "You can eat now ✓ {7:00 AM}".
+- It loops under 4 s: reminder → countdown → done. No sound. The device frame is a simple rounded rectangle in `bg.subtle`, not an Apple device image.
+- Caption: "Your mornings with PillPath".
+- With Reduce Motion, show the final frame. The accessibility label describes the sequence in one sentence.
+
+### 5.17 `WeekRoadmap` (onboarding screen 16)
+Four rows, "Week 1" to "Week 4", each with an SF Symbol (`pills.fill` or `syringe.fill`, `fork.knife`, `waveform.path.ecg`, `film.stack`) and one line. A thin vertical connector links the rows, and the current week is highlighted in `brand.primarySoft`. No numbers about weight.
+
+### 5.18 `ChecklistCard` ("Getting started", Today)
+A `Card` with the title "Getting started" and 3 rows, each with a circle that fills with `state.success` when done. Each row is a button that opens its action. A dismiss (×) button is at top right. After the last item completes, the card collapses with a short fade (none with Reduce Motion).
+
+### 5.19 `RecapCard` ("Your first week", Today)
+A `Card` with `brand.primarySoft` background and up to 3 stat rows in Metric L (real counts only), then one line of renewal text in `.footnote` `text.secondary` with a "Manage" `TextButton`. It's shown once.
 
 ---
 
