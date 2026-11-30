@@ -22,10 +22,12 @@ Caps: max 20 subagents, each returns <=300 words, no nested subagents, research 
 | 9 | R2 | Sonnet | Title II public-entity web + PDF remediation | done — killed |
 | 10 | R2 | Sonnet | CIPA tracking audit + remediation | done — killed (SB 690) |
 | 11 | R2 | Sonnet | White-label dev retainer for agencies | done — killed (price) |
-| 12 | R2b | Sonnet | Bid/proposal production for gov contractors | launched 20:53 |
-| 13 | R2b | Sonnet | End-of-life web stack rescue | launched 20:53 |
-| 14 | R2b | Sonnet | Stale mobile app compliance updates | launched 20:53 |
-| 15 | R2b | Sonnet | Automate-the-role builds (job-post trigger) | launched 20:53 |
+| 12 | R2b | Sonnet | Bid/proposal production for gov contractors | done — borderline, finalist |
+| 13 | R2b | Sonnet | End-of-life web stack rescue | done — fails floor |
+| 14 | R2b | Sonnet | Stale mobile app compliance updates | done — weak |
+| 15 | R2b | Sonnet | Automate-the-role builds (job-post trigger) | done — borderline, third |
+| 16 | R3 | Opus | Deep dive: post-lawsuit ADA remediation | launched 20:58 |
+| 17 | R3 | Opus | Deep dive: bid desk for gov contractors | launched 20:58 |
 
 ## After Round 1 (wide scan) — 20:50 UTC
 **Signals that mattered**
@@ -73,3 +75,16 @@ WebFetch and to label snippet-level figures.
 **Decision:** added Round 2b (4 Sonnet) on replacement ideas that avoid the failure modes above — hands-on work, a dated
 non-legal trigger visible in free public data, and a budget anchor far above $3k. Agent budget: 11 used + 4 = 15, leaving
 5 for two finalists (2 Opus, 2 red team, 1 verify).
+
+## After Round 2b (replacements) — 20:57 UTC
+- All four replacements also landed at $1.5k-$3.5k for a newcomer's realistic first offer. Nine of nine tested ideas sit at
+  or under the $3k floor on day one. The pattern is now the finding: **the $3k-per-deal floor with zero track record
+  is the binding constraint**, not the choice of niche.
+- Cheap substitutes anchor every "detectable technical defect" pitch: $12/month PHP extended support, $149 PHP bumps,
+  $720-$1,200/month offshore assistants, $49/month AP software.
+- Unsolicited "I found a problem on your site" emails are read as "beg bounty" — a second strike against scan-based hooks.
+- What still differentiates the two finalists: a free public list of named prospects tied to a dated event the prospect
+  did not choose (a lawsuit filed, a solicitation due), and a price band that does reach $3k+ for part of the market.
+- Bid proposals: plan-holder lists with emails are public (San Mateo County example); federal success fees are barred
+  (FAR 52.203-5); open question is how many listed solicitations need a narrative proposal at all (sealed bids do not).
+- Agent budget: 15 used. Remaining 5 = 2 Opus deep dives + 2 Sonnet red teams + 1 Sonnet verify. No spare.
