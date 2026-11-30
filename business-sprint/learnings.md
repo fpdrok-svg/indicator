@@ -26,8 +26,10 @@ Caps: max 20 subagents, each returns <=300 words, no nested subagents, research 
 | 13 | R2b | Sonnet | End-of-life web stack rescue | done — fails floor |
 | 14 | R2b | Sonnet | Stale mobile app compliance updates | done — weak |
 | 15 | R2b | Sonnet | Automate-the-role builds (job-post trigger) | done — borderline, third |
-| 16 | R3 | Opus | Deep dive: post-lawsuit ADA remediation | launched 20:58 |
-| 17 | R3 | Opus | Deep dive: bid desk for gov contractors | launched 20:58 |
+| 16 | R3 | Opus | Deep dive: post-lawsuit ADA remediation | done — does not clear the bar |
+| 17 | R3 | Opus | Deep dive: bid desk for gov contractors | done — does not clear the bar |
+| 18 | Red team | Sonnet | ADA remediation plan (plan only) | launched 21:01 |
+| 19 | Red team | Sonnet | Bid desk plan (plan only) | launched 21:01 |
 
 ## After Round 1 (wide scan) — 20:50 UTC
 **Signals that mattered**
@@ -88,3 +90,14 @@ non-legal trigger visible in free public data, and a budget anchor far above $3k
 - Bid proposals: plan-holder lists with emails are public (San Mateo County example); federal success fees are barred
   (FAR 52.203-5); open question is how many listed solicitations need a narrative proposal at all (sealed bids do not).
 - Agent budget: 15 used. Remaining 5 = 2 Opus deep dives + 2 Sonnet red teams + 1 Sonnet verify. No spare.
+
+## After Round 3 (deep dives) — 21:01 UTC
+- Both finalists fail the bar on the deep dive's own numbers. ADA remediation: about 1.2 deals/month from direct outreach
+  because the pool of new Shopify defendants is small (~84-120/month); realistic $3k-7k/month by months 3-6.
+  Bid desk: needs 2,500-7,350 cold emails a month, which no free source or free sending setup supports; realistic
+  $2k-5k/month early, maybe $8k-12k by months 9-12.
+- New signal: founder time per deal is 20-36 hours even with the agent doing the build — "90% delivered by Claude Code"
+  holds for the production work, not for sales, client inputs, manual testing and QA.
+- New signal: volume cold email is itself in tension with $0 (thousands of sends a month need paid sending infrastructure).
+  Low-volume, trigger-based outreach is the only kind that fits the constraint.
+- Both deep-dive agents returned <=300 words and also wrote a detail file (536 and 599 words) to research/.
