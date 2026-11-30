@@ -17,11 +17,15 @@ Caps: max 20 subagents, each returns <=300 words, no nested subagents, research 
 | 4 | R1 | Haiku | Commission / performance deals | done |
 | 5 | R1 | Haiku | Compliance-driven needs | done |
 | 6 | R1 | Haiku | Marketplaces + document deliverables | done |
-| 7 | R2 | Sonnet | VPAT/ACR + audit for SaaS vendors | launched 20:48 |
-| 8 | R2 | Sonnet | ADA/WCAG remediation for e-commerce | launched 20:48 |
-| 9 | R2 | Sonnet | Title II public-entity web + PDF remediation | launched 20:48 |
-| 10 | R2 | Sonnet | CIPA tracking audit + remediation | launched 20:48 |
-| 11 | R2 | Sonnet | White-label dev retainer for agencies | launched 20:48 |
+| 7 | R2 | Sonnet | VPAT/ACR + audit for SaaS vendors | done — fails $3k floor |
+| 8 | R2 | Sonnet | ADA/WCAG remediation for e-commerce | done — weak, narrowed |
+| 9 | R2 | Sonnet | Title II public-entity web + PDF remediation | done — killed |
+| 10 | R2 | Sonnet | CIPA tracking audit + remediation | done — killed (SB 690) |
+| 11 | R2 | Sonnet | White-label dev retainer for agencies | done — killed (price) |
+| 12 | R2b | Sonnet | Bid/proposal production for gov contractors | launched 20:53 |
+| 13 | R2b | Sonnet | End-of-life web stack rescue | launched 20:53 |
+| 14 | R2b | Sonnet | Stale mobile app compliance updates | launched 20:53 |
+| 15 | R2b | Sonnet | Automate-the-role builds (job-post trigger) | launched 20:53 |
 
 ## After Round 1 (wide scan) — 20:50 UTC
 **Signals that mattered**
@@ -43,3 +47,29 @@ Caps: max 20 subagents, each returns <=300 words, no nested subagents, research 
 - Fetch primary pricing pages; find buyer-side evidence (RFPs, job posts, forum threads).
 - For each of the five: the cheap substitute and its price, the manual part Claude Code cannot do, and the legal gate.
 - Verify Title II dates (scout: 26 Apr 2027 for 50k+, 26 Apr 2028 for smaller entities).
+
+## After Round 2 (medium) — 20:52 UTC
+**All five ideas failed or weakened.** Why:
+1. Price ceilings. Published prices for one-off deliverables to small buyers cluster at $1k-$3k: accessibility audit
+   $1,250-2,750, VPAT/ACR $350-550, PDF remediation $5-8/page, unlimited white-label dev about $749-1,497/mo. The $3k floor
+   needs a bundle, a bigger buyer, or real hands-on work in the client's code.
+2. AI SaaS undercuts report-type deliverables (AI VPAT generator from $19/mo; tracking scanners sold as SaaS).
+3. Legal triggers are fragile. California SB 690 (signed 30 Sep 2026) ends private CIPA pen-register suits from
+   1 Jan 2027. DOJ's 20 Apr 2026 interim rule pushed ADA Title II dates out a year and signals further softening.
+4. Cold email that points at legal exposure reads as a shakedown.
+5. Buyers who are developers or agencies can adopt AI coding tools themselves.
+
+**What survived:** ADA remediation narrowed to companies already sued (public dockets, settlement obligation to fix).
+
+**Environment — BLOCKED hosts (noted, not retried, no workaround)**
+WebFetch failed for almost every vendor host (network allowlist / DNS not allowed): thewhitelabelagency.com, g2.com,
+geeksforgrowth.com, morganlewis.com, troutman.com, privado.ai, federalregister.gov, das.osu.edu, co.dakota.mn.us,
+accessible.org, ada.gov, accessibe.com, ftc.gov, community.shopify.com.
+Consequence: every Round 2 number is a search-result snippet, not a page anyone read. Later rounds are told to skip
+WebFetch and to label snippet-level figures.
+
+**Conflict to resolve in Verify:** Title II large-entity date — two sources say 26 Apr 2027, one analyst said 26 Apr 2028.
+
+**Decision:** added Round 2b (4 Sonnet) on replacement ideas that avoid the failure modes above — hands-on work, a dated
+non-legal trigger visible in free public data, and a budget anchor far above $3k. Agent budget: 11 used + 4 = 15, leaving
+5 for two finalists (2 Opus, 2 red team, 1 verify).
