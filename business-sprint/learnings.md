@@ -28,8 +28,9 @@ Caps: max 20 subagents, each returns <=300 words, no nested subagents, research 
 | 15 | R2b | Sonnet | Automate-the-role builds (job-post trigger) | done — borderline, third |
 | 16 | R3 | Opus | Deep dive: post-lawsuit ADA remediation | done — does not clear the bar |
 | 17 | R3 | Opus | Deep dive: bid desk for gov contractors | done — does not clear the bar |
-| 18 | Red team | Sonnet | ADA remediation plan (plan only) | launched 21:01 |
-| 19 | Red team | Sonnet | Bid desk plan (plan only) | launched 21:01 |
+| 18 | Red team | Sonnet | ADA remediation plan (plan only) | done — 3% |
+| 19 | Red team | Sonnet | Bid desk plan (plan only) | done — 3% |
+| 20 | Verify | Sonnet | Re-check 14 key claims from scratch | launched 21:03 |
 
 ## After Round 1 (wide scan) — 20:50 UTC
 **Signals that mattered**
@@ -101,3 +102,13 @@ non-legal trigger visible in free public data, and a budget anchor far above $3k
 - New signal: volume cold email is itself in tension with $0 (thousands of sends a month need paid sending infrastructure).
   Low-volume, trigger-based outreach is the only kind that fits the constraint.
 - Both deep-dive agents returned <=300 words and also wrote a detail file (536 and 599 words) to research/.
+
+## After red team — 21:03 UTC
+- Both plans: 3% chance of $15k/month within 12 months, per red teams that saw only the plan.
+- Shared top objection: funnel rates are guesses well above independent cold-email benchmarks, and a sender with no
+  reputation, references or insurance converts worse than the benchmark, not better.
+- ADA-specific: the referral channel that carries 3-4 of the 5 monthly deals has no evidence behind it.
+- Bid-desk-specific: RFPs are open about 21 days, so the time to find, email, close and onboard a bidder is too short.
+- Decision: no idea clears the bar. Least-bad for a $0 test is post-lawsuit ADA remediation — the test costs about
+  150 hand-sent emails and 30 partner pitches, against 2,500+ emails for the bid desk.
+- All 20 subagents are now used. No further searching.
