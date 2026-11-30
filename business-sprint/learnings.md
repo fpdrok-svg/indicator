@@ -30,7 +30,7 @@ Caps: max 20 subagents, each returns <=300 words, no nested subagents, research 
 | 17 | R3 | Opus | Deep dive: bid desk for gov contractors | done — does not clear the bar |
 | 18 | Red team | Sonnet | ADA remediation plan (plan only) | done — 3% |
 | 19 | Red team | Sonnet | Bid desk plan (plan only) | done — 3% |
-| 20 | Verify | Sonnet | Re-check 14 key claims from scratch | launched 21:03 |
+| 20 | Verify | Sonnet | Re-check 14 key claims from scratch | done — 4 confirmed, 9 partly, 1 unconfirmed |
 
 ## After Round 1 (wide scan) — 20:50 UTC
 **Signals that mattered**
@@ -80,9 +80,9 @@ non-legal trigger visible in free public data, and a budget anchor far above $3k
 5 for two finalists (2 Opus, 2 red team, 1 verify).
 
 ## After Round 2b (replacements) — 20:57 UTC
-- All four replacements also landed at $1.5k-$3.5k for a newcomer's realistic first offer. Nine of nine tested ideas sit at
-  or under the $3k floor on day one. The pattern is now the finding: **the $3k-per-deal floor with zero track record
-  is the binding constraint**, not the choice of niche.
+- All four replacements landed at $1.5k-$4k for a newcomer's realistic first offer (analyst estimates). Eight of the nine
+  tested ideas top out at $3,500 or less on day one; the ninth reaches $4,000. The pattern is now the finding: **the
+  $3k-per-deal floor with zero track record is the binding constraint**, not the choice of niche.
 - Cheap substitutes anchor every "detectable technical defect" pitch: $12/month PHP extended support, $149 PHP bumps,
   $720-$1,200/month offshore assistants, $49/month AP software.
 - Unsolicited "I found a problem on your site" emails are read as "beg bounty" — a second strike against scan-based hooks.
@@ -112,3 +112,24 @@ non-legal trigger visible in free public data, and a budget anchor far above $3k
 - Decision: no idea clears the bar. Least-bad for a $0 test is post-lawsuit ADA remediation — the test costs about
   150 hand-sent emails and 30 partner pitches, against 2,500+ emails for the bid desk.
 - All 20 subagents are now used. No further searching.
+
+## After Verify — 21:06 UTC (final)
+- 4 of 14 claims confirmed, 9 partly, 1 unconfirmed, none flatly wrong. See research/verify.md.
+- Corrections that matter: Accessible.org remediation is $1,500-$3,500 (small) / $3,500-$7,500 (medium), higher than the
+  earlier snippet, so a $3,500 audit-plus-fix bundle is inside an established vendor's published range. The Shopify share
+  (32.4%) is EcomBack data, not UsableNet, from one half-year. Repeat-defendant share is 45% across all cases.
+- Title II dates settled: 26 Apr 2027 (50k+) and 26 Apr 2028 (smaller). SB 690 signing confirmed.
+- Funnel conversion rates are still guesses; the only independent figure is 0.45% replies per cold email sent (Belkins).
+
+## What I would search next (not done — agent cap reached)
+1. Real count of new Shopify defendants per week from the dockets themselves (this is a build task, not a search).
+2. Whether any defense firm publicly lists remediation vendors it refers to.
+3. Buyer-side price evidence: forum threads or reviews where a sued merchant says what they paid for remediation.
+4. Whether relaxing one constraint (a $1.5k floor, a small monthly budget, or a credentialed partner) changes the ranking
+   of the nine tested ideas — "automate-the-role" and the bid desk both improve most with references.
+
+## Meta-learnings about running this sprint
+- Scouts finished in under a minute each because page fetching was blocked; breadth was cheap, depth was not available.
+- The 20-agent cap, not the 2-hour clock, was the binding limit. The whole sprint took about 30 minutes.
+- Every "detectable defect + cold email" idea hit the same two walls: a cheap substitute and the shakedown/"beg bounty" read.
+- Giving the red team only the plan worked: both arrived at the deep dives' conclusions without seeing them.
